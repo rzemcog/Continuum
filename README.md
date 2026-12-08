@@ -18,11 +18,14 @@ It is an experimental research project, not a production agent framework or a cl
 
 Early experimental stage. R01 has demonstrated scalar-state persistence and historical branching in a deterministic local prototype. The initial [R02/R04 pilot](experiments/R02_R04.md) measures neural specialization, forgetting, retention and a naive weight merge on synthetic tasks. It is not evidence of autonomous or collective intelligence. See [R01 results](experiments/R01.md).
 
+The [capability acquisition workbench](experiments/WORKBENCH.md) integrates an existing learning library with versioned candidate states and a bounded decision interface. Its scripted lifecycle and mocked model protocol passed local tests; a live model backend remains unverified.
+
 The initial implementation language is Python. The repository's working language is English. Neither choice constrains the eventual internal representations or architecture of experimental agents.
 
 ## Start here
 
 - [Genesis](GENESIS.md): origin, hypotheses, principles and boundaries.
 - [Research programme](RESEARCH.md): initial experiments and evidence requirements.
+- [Capability acquisition workbench](experiments/WORKBENCH.md): prior art, runnable prototype, evidence and limitations.
 
 Architecture will be developed through experiments and revised as evidence accumulates.
