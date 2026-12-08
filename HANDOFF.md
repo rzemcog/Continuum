@@ -18,14 +18,15 @@ Working language: English. Initial implementation: Python. Both implementation c
 - R02/R04: synthetic neural classifier pilot on specialization, forgetting, retention and naive merging. See experiments/R02_R04.md. The record reports a local run but exact correspondence to the committed source was not established; rerun before relying on its results.
 - Capability workbench: continuum/workbench.py and tests/test_workbench.py. See experiments/WORKBENCH.md. All four existing tests and five R01 tests passed locally on 2026-12-08. The fixture and mocked HTTP protocol are verified; no live model decision has been verified.
 - R03 pilot: continuum/inheritance.py and tests/test_inheritance.py. Persistent branch heads, independently versioned specialists, historical forks, selective adoption and removal. Three new tests passed. Selective adoption retained the recipient's capability in both donor orders (9/9 test phrases); unconditional adoption depended on order (3/9 or 9/9). Centralized reference also 9/9. Protocol, evidence and limitations: experiments/R03_INHERITANCE.md. Raw JSON and SQLite archive retained. Fixed policies; no autonomous strategy demonstrated.
+- Model-directed laboratory: continuum/lab.py and tests/test_lab.py. Live Qwen3.8-Flash-Next through Strata chose a comparative probe, then inherited donor-a's search module and selected experiment-4 after reopening the archive. Held-out accuracy 6/9 to 9/9; calculate artifact and original lineage preserved. One timeout and one schema rejection recorded; all 15 local tests passed. See experiments/LAB.md for raw results and exact provenance. The participant controls a small text-routing substrate; mechanism proposals are recorded only.
 - No persistent autonomous population, general-purpose cognitive graph, live neural-architecture modification or collective intelligence has been demonstrated.
 - The workbench starts from a root on each invocation; its archive persists revisions but it is not yet a resumable agent lifecycle. Its classifier only predicts labels; it does not execute tools. Its small action catalogue and acceptance criterion are experiment-specific.
 
-## Next milestone: live developmental decisions
+## Next milestone: developmental choices and mechanisms
 
-1. Verify an operator-authorized OpenAI-compatible chat endpoint and exact served model identifier. Existing local probes and their limits are recorded in experiments/R03_INHERITANCE.md. Do not invent an alias or publish credentials.
-2. Verify a real workbench proposal and capture raw decisions, backend identity, candidate and active revisions, before/after scores and errors. Keep fixture and live results separate.
-3. Reuse the existing inheritance mechanism and test developmental choices with multiple meaningful competing actions, varied experience and uncertain consequences. Compare with fixed and random policies under comparable budgets. Do not equate scripted acceptance with autonomous development or impose the pilot's score rule as a universal objective.
+1. Extend the initial observed evidence-informed state change to less obvious developmental alternatives and participant-generated tests. Keep fixture and live evidence separate. Preserve rejected model responses and negative results. Strata is shared with Hermes and serves requests sequentially; use the bounded 600-second HTTP socket timeout without changing Strata configuration or interrupting other workloads.
+2. Compare model-directed decisions against fixed and random policies under comparable budgets, varying experience and uncertainty. Separate model-defined criteria from environment measurements and operator limits. Avoid a universal fitness rule.
+3. R07: investigate how participants can propose, test and revise developmental mechanisms. Define an isolated executable mechanism experiment using actual participant proposals as evidence. Avoid specifying a final cognitive architecture before those experiments.
 
 This is a candidate research sequence, not a required global roadmap. If evidence invalidates a step, record the reason and revise the experiment within the agreed research objective.
 
@@ -50,6 +51,8 @@ Live backend example (replace placeholders with the actual configuration):
 ```
 
 The port is illustrative, not a discovered server. The endpoint must support /chat/completions. Supply CONTINUUM_API_KEY through the local environment if authentication is required. The Codex login is not an inference API key for this program.
+
+For the model-directed laboratory, use `python -m continuum.lab --db <new-or-working-copy.sqlite> --endpoint <verified-url> --model <verified-id> --steps 3 --max-tokens 2048 --timeout 600`. Existing databases resume their selected trajectory and history. Copy archived experiment databases before resuming; never overwrite the originals.
 
 ## Continuity protocol
 

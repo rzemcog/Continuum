@@ -54,6 +54,14 @@ Question: can branching and recombination yield useful forms of organization tha
 
 Defer the experimental protocol until the earlier mechanisms provide a working substrate and a credible way to distinguish novelty from random variation. Maintain a diverse archive rather than imposing a single global fitness score. Compare against fixed-architecture and random-search controls.
 
+## R07 — Plasticity of developmental mechanisms
+
+Question: can an experimental intelligence formulate, test, retain, revise or abandon the mechanisms through which its cognitive organization changes?
+
+Treat developmental mechanisms as experimental objects with provenance and independently restorable versions. Compare an intelligence's proposed changes to an unchanged mechanism under comparable conditions and budgets. Let the participant formulate research questions and criteria before observing outcomes; retain measurements and negative results independently of its interpretation. A proposed mechanism may be investigated without committing the active lineage to it.
+
+The initial [model-directed laboratory](experiments/LAB.md) records mechanism proposals but cannot execute them. The protocol for testing executable mechanism changes remains open. Operator-controlled resource limits, external authorization and isolation are outside the participant's modification authority.
+
 ## Evidence record
 
 Every reported experiment should identify its hypothesis, code revision, environment, inputs, random seeds where applicable, baselines, measurements, raw result locations, limitations, and conclusions. Distinguish proposed, running, completed, and inconclusive experiments. Do not describe unexecuted tests as evidence.

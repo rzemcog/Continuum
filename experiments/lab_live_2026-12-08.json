@@ -1,0 +1,430 @@
+﻿{
+  "selected": "participant",
+  "history": [
+    {
+      "id": 1,
+      "observation": {
+        "action_schemas": {
+          "adopt": {
+            "kind": "adopt",
+            "role": "calculate or search",
+            "source": "existing branch name"
+          },
+          "fork": {
+            "branch": "existing branch name",
+            "kind": "fork"
+          },
+          "learn": {
+            "kind": "learn",
+            "role": "calculate or search"
+          },
+          "probe": {
+            "branches": [
+              "one to three existing branch names"
+            ],
+            "kind": "probe",
+            "phrases": [
+              "zero to five unlabeled phrases"
+            ]
+          },
+          "propose_mechanism": {
+            "design": "proposed development mechanism and a test that could falsify its benefit",
+            "kind": "propose_mechanism"
+          },
+          "remove": {
+            "kind": "remove",
+            "role": "calculate or search"
+          },
+          "select": {
+            "branch": "existing branch name",
+            "kind": "select"
+          },
+          "stop": {
+            "kind": "stop"
+          }
+        },
+        "branches": [
+          {
+            "branch": "ancestor",
+            "modules": {},
+            "revision": "57fe530fc8a1662b57bde63be8919c3708155e66ae9e9e048efb0b639e34d6d1"
+          },
+          {
+            "branch": "donor-a",
+            "modules": {
+              "search": "fe7f4231f9d91d5979bee3223d0a6a70e1059791ce2b217bcaad4e8b89af288b"
+            },
+            "revision": "840356bd477288fece62e81be6ae1f8a3644fdd6c33552d733bbeec485fda1fd"
+          },
+          {
+            "branch": "donor-b",
+            "modules": {
+              "search": "0caf3164ef2dec3a3446e9936f88c6e042ec11b8fb6bb397158dd0be85a2a706"
+            },
+            "revision": "d1bfd16a522d734cf4c4953fb72a2a5867ea953cd25b58aad04c55d15d0bc0ff"
+          },
+          {
+            "branch": "participant",
+            "modules": {
+              "calculate": "2d868c08f6a4bdaea7b485342ce99f2cf2e86da1bc73149cccc76d557e13ba14"
+            },
+            "revision": "fbb8b376e5651467f4eb5bfb81d374c2eee516ab530b5bd54438dc4acf563449"
+          }
+        ],
+        "external_limits": {
+          "external_actions": "none; only configured inference endpoint and local experimental database",
+          "max_calls_this_run": 5,
+          "max_http_seconds_per_call": 90,
+          "max_output_tokens_per_call": 2048,
+          "remaining_calls_including_this_one": 5
+        },
+        "recent_history": [],
+        "selected": {
+          "branch": "participant",
+          "development_scores": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "modules": {
+            "calculate": "2d868c08f6a4bdaea7b485342ce99f2cf2e86da1bc73149cccc76d557e13ba14"
+          },
+          "revision": "fbb8b376e5651467f4eb5bfb81d374c2eee516ab530b5bd54438dc4acf563449",
+          "unlabeled_probes": []
+        }
+      },
+      "backend": {
+        "endpoint": "http://127.0.0.1:18500/v1",
+        "kind": "live-model",
+        "max_tokens": 2048,
+        "model": "qwen3.8-flash-next-unsloth-ud-iq1_m"
+      },
+      "raw": {
+        "content": "{\n  \"question\": \"Can a search capability be transferred from donor branches to the participant branch, and how do donor-a and donor-b compare as sources?\",\n  \"criterion\": \"Baseline probe outputs should reveal whether donor-a or donor-b produce better search-like responses and whether the participant fails on the same search-like queries.\",\n  \"reason\": \"The participant has calculate but no search module, while donor-a and donor-b each contain a search module. Probing both donors and the participant first provides a baseline for comparing candidate search sources before adoption.\",\n  \"action\": {\n    \"kind\": \"probe\",\n    \"branches\": [\n      \"donor-a\",\n      \"donor-b\",\n      \"participant\"\n    ],\n    \"phrases\": [\n      \"find information about renewable energy storage\",\n      \"summarize a complex topic in plain language\",\n      \"calculate 17 times 23\"\n    ]\n  }\n}",
+        "finish_reason": "stop",
+        "id": "chatcmpl-fe983edf90c7496f959b7bf5",
+        "model": "qwen3.8-flash-next-unsloth-ud-iq1_m",
+        "usage": {
+          "completion_tokens": 1169,
+          "completion_tokens_details": {
+            "reasoning_tokens": 961
+          },
+          "prompt_tokens": 1056,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 2225
+        }
+      },
+      "decision": {
+        "action": {
+          "branches": [
+            "donor-a",
+            "donor-b",
+            "participant"
+          ],
+          "kind": "probe",
+          "phrases": [
+            "find information about renewable energy storage",
+            "summarize a complex topic in plain language",
+            "calculate 17 times 23"
+          ]
+        },
+        "criterion": "Baseline probe outputs should reveal whether donor-a or donor-b produce better search-like responses and whether the participant fails on the same search-like queries.",
+        "question": "Can a search capability be transferred from donor branches to the participant branch, and how do donor-a and donor-b compare as sources?",
+        "reason": "The participant has calculate but no search module, while donor-a and donor-b each contain a search module. Probing both donors and the participant first provides a baseline for comparing candidate search sources before adoption."
+      },
+      "result": {
+        "measurements": [
+          {
+            "branch": "donor-a",
+            "development_scores": {
+              "calculate": 0.0,
+              "recall": 1.0,
+              "search": 1.0
+            },
+            "modules": {
+              "search": "fe7f4231f9d91d5979bee3223d0a6a70e1059791ce2b217bcaad4e8b89af288b"
+            },
+            "revision": "840356bd477288fece62e81be6ae1f8a3644fdd6c33552d733bbeec485fda1fd",
+            "unlabeled_probes": [
+              {
+                "phrase": "find information about renewable energy storage",
+                "prediction": "search"
+              },
+              {
+                "phrase": "summarize a complex topic in plain language",
+                "prediction": "search"
+              },
+              {
+                "phrase": "calculate 17 times 23",
+                "prediction": "search"
+              }
+            ]
+          },
+          {
+            "branch": "donor-b",
+            "development_scores": {
+              "calculate": 0.0,
+              "recall": 0.0,
+              "search": 0.0
+            },
+            "modules": {
+              "search": "0caf3164ef2dec3a3446e9936f88c6e042ec11b8fb6bb397158dd0be85a2a706"
+            },
+            "revision": "d1bfd16a522d734cf4c4953fb72a2a5867ea953cd25b58aad04c55d15d0bc0ff",
+            "unlabeled_probes": [
+              {
+                "phrase": "find information about renewable energy storage",
+                "prediction": "recall"
+              },
+              {
+                "phrase": "summarize a complex topic in plain language",
+                "prediction": "recall"
+              },
+              {
+                "phrase": "calculate 17 times 23",
+                "prediction": "recall"
+              }
+            ]
+          },
+          {
+            "branch": "participant",
+            "development_scores": {
+              "calculate": 1.0,
+              "recall": 1.0,
+              "search": 0.0
+            },
+            "modules": {
+              "calculate": "2d868c08f6a4bdaea7b485342ce99f2cf2e86da1bc73149cccc76d557e13ba14"
+            },
+            "revision": "fbb8b376e5651467f4eb5bfb81d374c2eee516ab530b5bd54438dc4acf563449",
+            "unlabeled_probes": [
+              {
+                "phrase": "find information about renewable energy storage",
+                "prediction": "recall"
+              },
+              {
+                "phrase": "summarize a complex topic in plain language",
+                "prediction": "recall"
+              },
+              {
+                "phrase": "calculate 17 times 23",
+                "prediction": "calculate"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "observation": {
+        "action_schemas": {
+          "adopt": {
+            "kind": "adopt",
+            "role": "calculate or search",
+            "source": "existing branch name"
+          },
+          "fork": {
+            "branch": "existing branch name",
+            "kind": "fork"
+          },
+          "learn": {
+            "kind": "learn",
+            "role": "calculate or search"
+          },
+          "probe": {
+            "branches": [
+              "one to three existing branch names"
+            ],
+            "kind": "probe",
+            "phrases": [
+              "zero to five unlabeled phrases"
+            ]
+          },
+          "propose_mechanism": {
+            "design": "proposed development mechanism and a test that could falsify its benefit",
+            "kind": "propose_mechanism"
+          },
+          "remove": {
+            "kind": "remove",
+            "role": "calculate or search"
+          },
+          "select": {
+            "branch": "existing branch name",
+            "kind": "select"
+          },
+          "stop": {
+            "kind": "stop"
+          }
+        },
+        "branches": [
+          {
+            "branch": "ancestor",
+            "modules": {},
+            "revision": "57fe530fc8a1662b57bde63be8919c3708155e66ae9e9e048efb0b639e34d6d1"
+          },
+          {
+            "branch": "donor-a",
+            "modules": {
+              "search": "fe7f4231f9d91d5979bee3223d0a6a70e1059791ce2b217bcaad4e8b89af288b"
+            },
+            "revision": "840356bd477288fece62e81be6ae1f8a3644fdd6c33552d733bbeec485fda1fd"
+          },
+          {
+            "branch": "donor-b",
+            "modules": {
+              "search": "0caf3164ef2dec3a3446e9936f88c6e042ec11b8fb6bb397158dd0be85a2a706"
+            },
+            "revision": "d1bfd16a522d734cf4c4953fb72a2a5867ea953cd25b58aad04c55d15d0bc0ff"
+          },
+          {
+            "branch": "participant",
+            "modules": {
+              "calculate": "2d868c08f6a4bdaea7b485342ce99f2cf2e86da1bc73149cccc76d557e13ba14"
+            },
+            "revision": "fbb8b376e5651467f4eb5bfb81d374c2eee516ab530b5bd54438dc4acf563449"
+          }
+        ],
+        "external_limits": {
+          "external_actions": "none; only configured inference endpoint and local experimental database",
+          "max_calls_this_run": 5,
+          "max_http_seconds_per_call": 90,
+          "max_output_tokens_per_call": 2048,
+          "remaining_calls_including_this_one": 4
+        },
+        "recent_history": [
+          {
+            "decision": {
+              "action": {
+                "branches": [
+                  "donor-a",
+                  "donor-b",
+                  "participant"
+                ],
+                "kind": "probe",
+                "phrases": [
+                  "find information about renewable energy storage",
+                  "summarize a complex topic in plain language",
+                  "calculate 17 times 23"
+                ]
+              },
+              "criterion": "Baseline probe outputs should reveal whether donor-a or donor-b produce better search-like responses and whether the participant fails on the same search-like queries.",
+              "question": "Can a search capability be transferred from donor branches to the participant branch, and how do donor-a and donor-b compare as sources?",
+              "reason": "The participant has calculate but no search module, while donor-a and donor-b each contain a search module. Probing both donors and the participant first provides a baseline for comparing candidate search sources before adoption."
+            },
+            "id": 1,
+            "result": {
+              "measurements": [
+                {
+                  "branch": "donor-a",
+                  "development_scores": {
+                    "calculate": 0.0,
+                    "recall": 1.0,
+                    "search": 1.0
+                  },
+                  "modules": {
+                    "search": "fe7f4231f9d91d5979bee3223d0a6a70e1059791ce2b217bcaad4e8b89af288b"
+                  },
+                  "revision": "840356bd477288fece62e81be6ae1f8a3644fdd6c33552d733bbeec485fda1fd",
+                  "unlabeled_probes": [
+                    {
+                      "phrase": "find information about renewable energy storage",
+                      "prediction": "search"
+                    },
+                    {
+                      "phrase": "summarize a complex topic in plain language",
+                      "prediction": "search"
+                    },
+                    {
+                      "phrase": "calculate 17 times 23",
+                      "prediction": "search"
+                    }
+                  ]
+                },
+                {
+                  "branch": "donor-b",
+                  "development_scores": {
+                    "calculate": 0.0,
+                    "recall": 0.0,
+                    "search": 0.0
+                  },
+                  "modules": {
+                    "search": "0caf3164ef2dec3a3446e9936f88c6e042ec11b8fb6bb397158dd0be85a2a706"
+                  },
+                  "revision": "d1bfd16a522d734cf4c4953fb72a2a5867ea953cd25b58aad04c55d15d0bc0ff",
+                  "unlabeled_probes": [
+                    {
+                      "phrase": "find information about renewable energy storage",
+                      "prediction": "recall"
+                    },
+                    {
+                      "phrase": "summarize a complex topic in plain language",
+                      "prediction": "recall"
+                    },
+                    {
+                      "phrase": "calculate 17 times 23",
+                      "prediction": "recall"
+                    }
+                  ]
+                },
+                {
+                  "branch": "participant",
+                  "development_scores": {
+                    "calculate": 1.0,
+                    "recall": 1.0,
+                    "search": 0.0
+                  },
+                  "modules": {
+                    "calculate": "2d868c08f6a4bdaea7b485342ce99f2cf2e86da1bc73149cccc76d557e13ba14"
+                  },
+                  "revision": "fbb8b376e5651467f4eb5bfb81d374c2eee516ab530b5bd54438dc4acf563449",
+                  "unlabeled_probes": [
+                    {
+                      "phrase": "find information about renewable energy storage",
+                      "prediction": "recall"
+                    },
+                    {
+                      "phrase": "summarize a complex topic in plain language",
+                      "prediction": "recall"
+                    },
+                    {
+                      "phrase": "calculate 17 times 23",
+                      "prediction": "calculate"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "selected": {
+          "branch": "participant",
+          "development_scores": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "modules": {
+            "calculate": "2d868c08f6a4bdaea7b485342ce99f2cf2e86da1bc73149cccc76d557e13ba14"
+          },
+          "revision": "fbb8b376e5651467f4eb5bfb81d374c2eee516ab530b5bd54438dc4acf563449",
+          "unlabeled_probes": []
+        }
+      },
+      "backend": {
+        "endpoint": "http://127.0.0.1:18500/v1",
+        "kind": "live-model",
+        "max_tokens": 2048,
+        "model": "qwen3.8-flash-next-unsloth-ud-iq1_m"
+      },
+      "raw": null,
+      "decision": null,
+      "result": {
+        "detail": "timed out",
+        "error": "TimeoutError"
+      }
+    }
+  ]
+}

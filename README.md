@@ -22,6 +22,8 @@ The [capability acquisition workbench](experiments/WORKBENCH.md) integrates an e
 
 The [R03 inheritance pilot](experiments/R03_INHERITANCE.md) integrates persistent branches with independently versioned learned capabilities and compares fixed adoption policies. Autonomous development and collective intelligence remain research questions.
 
+The [model-directed laboratory](experiments/LAB.md) connects a live Qwen model to the inheritance substrate. The model formulated research questions and criteria, compared donors, inherited a learned component in a separate branch, and selected that branch across a restart. Held-out routing accuracy increased from 6/9 to 9/9 in one pilot. The learned capabilities are small text classifiers; the model's own weights and developmental mechanisms remain unchanged.
+
 The initial implementation language is Python. The repository's working language is English. Neither choice constrains the eventual internal representations or architecture of experimental agents.
 
 ## Start here

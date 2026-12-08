@@ -83,7 +83,7 @@ class Population(Archive):
         self.get(row[0])
         return row[0]
 
-    def scores(self, state, dataset):
+    def predictor(self, state):
         modules = []
         for role, artifact_id in sorted(state["modules"].items()):
             artifact = self.artifact(artifact_id)
@@ -97,6 +97,10 @@ class Population(Archive):
             margin, role = max(candidates, default=(0.0, "recall"))
             return role if margin > 0 else "recall"
 
+        return predict
+
+    def scores(self, state, dataset):
+        predict = self.predictor(state)
         return {label: sum(predict(text) == label for text in dataset[label]) / len(dataset[label]) for label in LABELS}
 
     def transition(self, name, parent, role, artifact_id, action, policy, source=None):
