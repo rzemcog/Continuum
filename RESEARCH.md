@@ -1,6 +1,6 @@
 # Research programme
 
-Status: proposed experiments. No results yet.
+Status: initial R01 experiment completed ([results](experiments/R01.md)); R02–R06 remain proposed.
 
 The questions below are independent research threads, not a mandatory implementation sequence. Revise protocols before execution when a confound or missing control is identified; record the reason.
 
@@ -56,4 +56,4 @@ Defer the experimental protocol until the earlier mechanisms provide a working s
 
 Every reported experiment should identify its hypothesis, code revision, environment, inputs, random seeds where applicable, baselines, measurements, raw result locations, limitations, and conclusions. Distinguish proposed, running, completed, and inconclusive experiments. Do not describe unexecuted tests as evidence.
 
-The first implementation target is R01; R04 can proceed independently. No claim about emergent intelligence follows from passing either.
+The initial R01 experiment is complete. A small controlled learning experiment combining R02 and R04 is a candidate next step; other threads can proceed independently. No claim about emergent intelligence follows from passing these experiments.
