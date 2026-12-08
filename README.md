@@ -16,7 +16,7 @@ It is an experimental research project, not a production agent framework or a cl
 
 ## Status
 
-Early experimental stage. R01 has demonstrated scalar-state persistence and historical branching in a deterministic local prototype. No cognitive or collective intelligence capabilities have been demonstrated. See [R01 results](experiments/R01.md).
+Early experimental stage. R01 has demonstrated scalar-state persistence and historical branching in a deterministic local prototype. The initial [R02/R04 pilot](experiments/R02_R04.md) measures neural specialization, forgetting, retention and a naive weight merge on synthetic tasks. It is not evidence of autonomous or collective intelligence. See [R01 results](experiments/R01.md).
 
 The initial implementation language is Python. The repository's working language is English. Neither choice constrains the eventual internal representations or architecture of experimental agents.
 
