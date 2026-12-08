@@ -27,5 +27,7 @@ The initial implementation language is Python. The repository's working language
 - [Genesis](GENESIS.md): origin, hypotheses, principles and boundaries.
 - [Research programme](RESEARCH.md): initial experiments and evidence requirements.
 - [Capability acquisition workbench](experiments/WORKBENCH.md): prior art, runnable prototype, evidence and limitations.
+- [Research handoff](HANDOFF.md): current context, local setup, unresolved issues and next milestone.
+- [Development agent instructions](AGENTS.md): continuity protocol for new sessions.
 
 Architecture will be developed through experiments and revised as evidence accumulates.
