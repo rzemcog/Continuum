@@ -24,6 +24,8 @@ Measure specialization, transfer, retention, error correlation, and diversity of
 
 ## R03 — Selective collective inheritance
 
+Initial controlled integration pilot: [persistent capability inheritance](experiments/R03_INHERITANCE.md). Broader selective inheritance and collective organization remain open.
+
 Question: can agents benefit from each other's experience without losing useful differentiation?
 
 Compare isolated agents, unrestricted shared memory, and selective retrieval or adoption using the same experience pool. Preserve provenance and conflicting observations. Evaluate individual and collective performance, unique discoveries, error correlation, and loss of specialization.

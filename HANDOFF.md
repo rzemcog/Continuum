@@ -16,25 +16,25 @@ Working language: English. Initial implementation: Python. Both implementation c
 
 - R01: deterministic SQLite scalar-state persistence and historical branching. See experiments/R01.md. This is not a cognitive runtime.
 - R02/R04: synthetic neural classifier pilot on specialization, forgetting, retention and naive merging. See experiments/R02_R04.md. The record reports a local run but exact correspondence to the committed source was not established; rerun before relying on its results.
-- Capability workbench: continuum/workbench.py and tests/test_workbench.py. See experiments/WORKBENCH.md for the reported four passing local tests, source checksums, prior-art review and limitations. The decision fixture and mocked HTTP protocol were exercised; no live model run has been verified.
+- Capability workbench: continuum/workbench.py and tests/test_workbench.py. See experiments/WORKBENCH.md. All four existing tests and five R01 tests passed locally on 2026-12-08. The fixture and mocked HTTP protocol are verified; no live model decision has been verified.
+- R03 pilot: continuum/inheritance.py and tests/test_inheritance.py. Persistent branch heads, independently versioned specialists, historical forks, selective adoption and removal. Three new tests passed. Selective adoption retained the recipient's capability in both donor orders (9/9 test phrases); unconditional adoption depended on order (3/9 or 9/9). Centralized reference also 9/9. Protocol, evidence and limitations: experiments/R03_INHERITANCE.md. Raw JSON and SQLite archive retained. Fixed policies; no autonomous strategy demonstrated.
 - No persistent autonomous population, general-purpose cognitive graph, live neural-architecture modification or collective intelligence has been demonstrated.
 - The workbench starts from a root on each invocation; its archive persists revisions but it is not yet a resumable agent lifecycle. Its classifier only predicts labels; it does not execute tools. Its small action catalogue and acceptance criterion are experiment-specific.
 
-## Next milestone: live model integration
+## Next milestone: live developmental decisions
 
-1. Inspect the checked-out revision and working tree. Read GENESIS.md, RESEARCH.md and experiments/WORKBENCH.md. Run the existing tests in a local virtual environment and record the actual output.
-2. Identify an operator-authorized OpenAI-compatible inference endpoint reachable from the execution environment and obtain the exact served model identifier. For a local server, query its /v1/models endpoint if implemented. Do not invent a URL or model alias, start a paid service, or publish credentials. A local server is preferable for the first run when available.
-3. Run the workbench with the real endpoint and capture the model proposal, candidate and active revision, before/after scores, backend identity and errors. Keep the fixture and live runs distinctly labeled. If the endpoint is unreachable or the response is invalid, report that and preserve diagnostic evidence; do not silently substitute the fixture.
-4. After the live integration is verified, investigate an extensible, versioned capability representation and more than one meaningful development action. Compare with fixed-policy controls. Support restoring and selecting a prior agent state, attaching/removing independently versioned capabilities and adopting artifacts from other branches through explicit contracts. Do not declare a final cognitive architecture before the evidence supports it.
+1. Verify an operator-authorized OpenAI-compatible chat endpoint and exact served model identifier. Existing local probes and their limits are recorded in experiments/R03_INHERITANCE.md. Do not invent an alias or publish credentials.
+2. Verify a real workbench proposal and capture raw decisions, backend identity, candidate and active revisions, before/after scores and errors. Keep fixture and live results separate.
+3. Reuse the existing inheritance mechanism and test developmental choices with multiple meaningful competing actions, varied experience and uncertain consequences. Compare with fixed and random policies under comparable budgets. Do not equate scripted acceptance with autonomous development or impose the pilot's score rule as a universal objective.
 
 This is a candidate research sequence, not a required global roadmap. If evidence invalidates a step, record the reason and revise the experiment within the agreed research objective.
 
 ## Local setup (Windows PowerShell)
 
-From the repository root with Python 3.13 installed:
+From the repository root with Python 3.14 installed (3.14.6 verified locally on 2026-12-08):
 
 ```powershell
-py -3.13 -m venv .venv
+py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install numpy==2.3.5 scikit-learn==1.8.0
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 .\.venv\Scripts\python.exe -m unittest -v experiments.test_r01

@@ -20,6 +20,8 @@ Early experimental stage. R01 has demonstrated scalar-state persistence and hist
 
 The [capability acquisition workbench](experiments/WORKBENCH.md) integrates an existing learning library with versioned candidate states and a bounded decision interface. Its scripted lifecycle and mocked model protocol passed local tests; a live model backend remains unverified.
 
+The [R03 inheritance pilot](experiments/R03_INHERITANCE.md) integrates persistent branches with independently versioned learned capabilities and compares fixed adoption policies. Autonomous development and collective intelligence remain research questions.
+
 The initial implementation language is Python. The repository's working language is English. Neither choice constrains the eventual internal representations or architecture of experimental agents.
 
 ## Start here

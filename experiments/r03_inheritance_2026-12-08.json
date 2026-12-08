@@ -1,0 +1,375 @@
+{
+  "backend": "fixed experimental policies",
+  "ancestor": "57fe530fc8a1662b57bde63be8919c3708155e66ae9e9e048efb0b639e34d6d1",
+  "recipient": "78bb82d56414cd99a89139b86e9d6e1c2dd1915446562ca28ef2e3ca0a075548",
+  "recipient_test": {
+    "calculate": 1.0,
+    "recall": 1.0,
+    "search": 0.0
+  },
+  "donors": {
+    "good": {
+      "revision": "07fb06400f9d4cecca8f44e8432453beb24b80ded03a174d8f1e25812020374c",
+      "modules": {
+        "search": "eb51de9fc4fd51b050274af868b6d00ae5760eb1ca8cd59d98ce65e8fe16b9c1"
+      },
+      "test": {
+        "calculate": 0.0,
+        "recall": 1.0,
+        "search": 1.0
+      }
+    },
+    "corrupt": {
+      "revision": "464f0d78441c1a194078b0a11405b8e0de570c9f429d88d5d0df18374173b9c8",
+      "modules": {
+        "search": "54f4be269843620463b85fd24377f5cca621c888ad9e73ac689279970f129ca4"
+      },
+      "test": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "search": 0.0
+      }
+    }
+  },
+  "conditions": {
+    "good-first/selective": {
+      "events": [
+        {
+          "candidate": "0ecbca2079f062f09c6c7426fc2d08ab6aa4f6b4af2484beed48cc6576e65be3",
+          "active": "0ecbca2079f062f09c6c7426fc2d08ab6aa4f6b4af2484beed48cc6576e65be3",
+          "branch": "good-first/selective",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "eb51de9fc4fd51b050274af868b6d00ae5760eb1ca8cd59d98ce65e8fe16b9c1",
+          "source": "07fb06400f9d4cecca8f44e8432453beb24b80ded03a174d8f1e25812020374c",
+          "policy": "selective",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 1.0
+          },
+          "accepted": true
+        },
+        {
+          "candidate": "f4117a105e835b3a656cbabb09964dd4110cd9ace0a998f55c14b34a952e120c",
+          "active": "0ecbca2079f062f09c6c7426fc2d08ab6aa4f6b4af2484beed48cc6576e65be3",
+          "branch": "good-first/selective",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "54f4be269843620463b85fd24377f5cca621c888ad9e73ac689279970f129ca4",
+          "source": "464f0d78441c1a194078b0a11405b8e0de570c9f429d88d5d0df18374173b9c8",
+          "policy": "selective",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 1.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 0.0,
+            "search": 0.0
+          },
+          "accepted": false
+        }
+      ],
+      "active": "0ecbca2079f062f09c6c7426fc2d08ab6aa4f6b4af2484beed48cc6576e65be3",
+      "modules": {
+        "calculate": "5c0658b82b1874af3ef04cd72a10eb0d83090ca354a14c2b51c4fbd6ac50cb89",
+        "search": "eb51de9fc4fd51b050274af868b6d00ae5760eb1ca8cd59d98ce65e8fe16b9c1"
+      },
+      "test": {
+        "calculate": 1.0,
+        "recall": 1.0,
+        "search": 1.0
+      }
+    },
+    "good-first/always": {
+      "events": [
+        {
+          "candidate": "519b226c24b4a8be97cfbc5c0feb0f59675225b255ad4184cca729c93d63a277",
+          "active": "519b226c24b4a8be97cfbc5c0feb0f59675225b255ad4184cca729c93d63a277",
+          "branch": "good-first/always",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "eb51de9fc4fd51b050274af868b6d00ae5760eb1ca8cd59d98ce65e8fe16b9c1",
+          "source": "07fb06400f9d4cecca8f44e8432453beb24b80ded03a174d8f1e25812020374c",
+          "policy": "always",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 1.0
+          },
+          "accepted": true
+        },
+        {
+          "candidate": "399464f5df1ef4aa573891bd835c7bd471397b72fecb0581bddbc6b4cf03e14d",
+          "active": "399464f5df1ef4aa573891bd835c7bd471397b72fecb0581bddbc6b4cf03e14d",
+          "branch": "good-first/always",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "54f4be269843620463b85fd24377f5cca621c888ad9e73ac689279970f129ca4",
+          "source": "464f0d78441c1a194078b0a11405b8e0de570c9f429d88d5d0df18374173b9c8",
+          "policy": "always",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 1.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 0.0,
+            "search": 0.0
+          },
+          "accepted": true
+        }
+      ],
+      "active": "399464f5df1ef4aa573891bd835c7bd471397b72fecb0581bddbc6b4cf03e14d",
+      "modules": {
+        "calculate": "5c0658b82b1874af3ef04cd72a10eb0d83090ca354a14c2b51c4fbd6ac50cb89",
+        "search": "54f4be269843620463b85fd24377f5cca621c888ad9e73ac689279970f129ca4"
+      },
+      "test": {
+        "calculate": 1.0,
+        "recall": 0.0,
+        "search": 0.0
+      }
+    },
+    "good-first/never": {
+      "events": [
+        {
+          "candidate": "2036e66c837c6f7d0eb8ed2deb27b581eec525546843897d3ef1708915b3007f",
+          "active": "7c481bd434f4f3205b300954d1e8b1c2fee8e04fb19b406c1d0f4e00369a703c",
+          "branch": "good-first/never",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "eb51de9fc4fd51b050274af868b6d00ae5760eb1ca8cd59d98ce65e8fe16b9c1",
+          "source": "07fb06400f9d4cecca8f44e8432453beb24b80ded03a174d8f1e25812020374c",
+          "policy": "never",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 1.0
+          },
+          "accepted": false
+        },
+        {
+          "candidate": "71adef6bc396783f7bfc3751686f8dabafd174f05587afdef83c3ee640ebadcb",
+          "active": "7c481bd434f4f3205b300954d1e8b1c2fee8e04fb19b406c1d0f4e00369a703c",
+          "branch": "good-first/never",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "54f4be269843620463b85fd24377f5cca621c888ad9e73ac689279970f129ca4",
+          "source": "464f0d78441c1a194078b0a11405b8e0de570c9f429d88d5d0df18374173b9c8",
+          "policy": "never",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 0.0,
+            "search": 0.0
+          },
+          "accepted": false
+        }
+      ],
+      "active": "7c481bd434f4f3205b300954d1e8b1c2fee8e04fb19b406c1d0f4e00369a703c",
+      "modules": {
+        "calculate": "5c0658b82b1874af3ef04cd72a10eb0d83090ca354a14c2b51c4fbd6ac50cb89"
+      },
+      "test": {
+        "calculate": 1.0,
+        "recall": 1.0,
+        "search": 0.0
+      }
+    },
+    "corrupt-first/selective": {
+      "events": [
+        {
+          "candidate": "d9143cecc0a9ba7f2d97c91d35a81fe5983182c5c7c97e9cc647c90a50d1001b",
+          "active": "74b55f00ae993c1cde623b502e1baa454d79a951feb15c51567d1fb5eb1b4f9b",
+          "branch": "corrupt-first/selective",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "54f4be269843620463b85fd24377f5cca621c888ad9e73ac689279970f129ca4",
+          "source": "464f0d78441c1a194078b0a11405b8e0de570c9f429d88d5d0df18374173b9c8",
+          "policy": "selective",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 0.0,
+            "search": 0.0
+          },
+          "accepted": false
+        },
+        {
+          "candidate": "628843b166f201ebd0924c2e3fa9d229bf93a55252f86ebb614bf88a9e152718",
+          "active": "628843b166f201ebd0924c2e3fa9d229bf93a55252f86ebb614bf88a9e152718",
+          "branch": "corrupt-first/selective",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "eb51de9fc4fd51b050274af868b6d00ae5760eb1ca8cd59d98ce65e8fe16b9c1",
+          "source": "07fb06400f9d4cecca8f44e8432453beb24b80ded03a174d8f1e25812020374c",
+          "policy": "selective",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 1.0
+          },
+          "accepted": true
+        }
+      ],
+      "active": "628843b166f201ebd0924c2e3fa9d229bf93a55252f86ebb614bf88a9e152718",
+      "modules": {
+        "calculate": "5c0658b82b1874af3ef04cd72a10eb0d83090ca354a14c2b51c4fbd6ac50cb89",
+        "search": "eb51de9fc4fd51b050274af868b6d00ae5760eb1ca8cd59d98ce65e8fe16b9c1"
+      },
+      "test": {
+        "calculate": 1.0,
+        "recall": 1.0,
+        "search": 1.0
+      }
+    },
+    "corrupt-first/always": {
+      "events": [
+        {
+          "candidate": "d74481462edca13dad4c14491f0867a55c1b55207dd6440be27fd77041ba82cd",
+          "active": "d74481462edca13dad4c14491f0867a55c1b55207dd6440be27fd77041ba82cd",
+          "branch": "corrupt-first/always",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "54f4be269843620463b85fd24377f5cca621c888ad9e73ac689279970f129ca4",
+          "source": "464f0d78441c1a194078b0a11405b8e0de570c9f429d88d5d0df18374173b9c8",
+          "policy": "always",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 0.0,
+            "search": 0.0
+          },
+          "accepted": true
+        },
+        {
+          "candidate": "c5ee2aea23d33a83642819c0a116e2673ed44c123e7b7026d8d7a8a41a76fed3",
+          "active": "c5ee2aea23d33a83642819c0a116e2673ed44c123e7b7026d8d7a8a41a76fed3",
+          "branch": "corrupt-first/always",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "eb51de9fc4fd51b050274af868b6d00ae5760eb1ca8cd59d98ce65e8fe16b9c1",
+          "source": "07fb06400f9d4cecca8f44e8432453beb24b80ded03a174d8f1e25812020374c",
+          "policy": "always",
+          "before": {
+            "calculate": 1.0,
+            "recall": 0.0,
+            "search": 0.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 1.0
+          },
+          "accepted": true
+        }
+      ],
+      "active": "c5ee2aea23d33a83642819c0a116e2673ed44c123e7b7026d8d7a8a41a76fed3",
+      "modules": {
+        "calculate": "5c0658b82b1874af3ef04cd72a10eb0d83090ca354a14c2b51c4fbd6ac50cb89",
+        "search": "eb51de9fc4fd51b050274af868b6d00ae5760eb1ca8cd59d98ce65e8fe16b9c1"
+      },
+      "test": {
+        "calculate": 1.0,
+        "recall": 1.0,
+        "search": 1.0
+      }
+    },
+    "corrupt-first/never": {
+      "events": [
+        {
+          "candidate": "d4ef310c38208f8c4d42a495a484fdfaeb5622225fe8d962f330c72b632b69ff",
+          "active": "78e640d08c798b61308670dcb24102e95160f1714a0b9db7ec27c57eb3e5f5ed",
+          "branch": "corrupt-first/never",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "54f4be269843620463b85fd24377f5cca621c888ad9e73ac689279970f129ca4",
+          "source": "464f0d78441c1a194078b0a11405b8e0de570c9f429d88d5d0df18374173b9c8",
+          "policy": "never",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 0.0,
+            "search": 0.0
+          },
+          "accepted": false
+        },
+        {
+          "candidate": "b6d26a52b5d01f0af0d46e9bd353e97b13da338d89fe1bf371e39741f56c5a9f",
+          "active": "78e640d08c798b61308670dcb24102e95160f1714a0b9db7ec27c57eb3e5f5ed",
+          "branch": "corrupt-first/never",
+          "kind": "adopt",
+          "role": "search",
+          "artifact": "eb51de9fc4fd51b050274af868b6d00ae5760eb1ca8cd59d98ce65e8fe16b9c1",
+          "source": "07fb06400f9d4cecca8f44e8432453beb24b80ded03a174d8f1e25812020374c",
+          "policy": "never",
+          "before": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 0.0
+          },
+          "after": {
+            "calculate": 1.0,
+            "recall": 1.0,
+            "search": 1.0
+          },
+          "accepted": false
+        }
+      ],
+      "active": "78e640d08c798b61308670dcb24102e95160f1714a0b9db7ec27c57eb3e5f5ed",
+      "modules": {
+        "calculate": "5c0658b82b1874af3ef04cd72a10eb0d83090ca354a14c2b51c4fbd6ac50cb89"
+      },
+      "test": {
+        "calculate": 1.0,
+        "recall": 1.0,
+        "search": 0.0
+      }
+    }
+  },
+  "centralized_joint_test": {
+    "calculate": 1.0,
+    "recall": 1.0,
+    "search": 1.0
+  }
+}
