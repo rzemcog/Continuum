@@ -1,6 +1,6 @@
 # R07 — Participant proposal protocol
 
-Status: implemented and locally verified with scripted responses on 2026-12-15. Live trial pending authentication. This is a protocol and implementation verification, not a live participant result.
+Status: implemented and locally verified with scripted responses on 2026-12-15. First live trial completed on the same date; see [live result](R07_LIVE.md).
 
 ## Protocol
 
@@ -12,16 +12,16 @@ An invalid or unavailable response is archived without generating evaluation sce
 
 ## Run
 
-Verify the served model and access with the operator's configured key. Do not copy the key into commands, logs or the repository. Set `CONTINUUM_API_KEY` through the authorized environment, then invoke from the repository root with a new database path and verified model identifier:
+Verify the served model and access at the operator-provided endpoint. If authentication is required, set `CONTINUUM_API_KEY` through the authorized environment. Do not copy the key into commands, logs or the repository. Invoke from the repository root with a new database path and verified model identifier:
 
 ```powershell
-.\.venv\Scripts\python.exe -m continuum.mechanism_participant --db new-r07-participant.sqlite --endpoint http://127.0.0.1:18500/v1 --model VERIFIED_MODEL_ID --max-tokens 2048 --timeout 600
+.\.venv\Scripts\python.exe -m continuum.mechanism_participant --db new-r07-participant.sqlite --endpoint http://127.0.0.1:47831/v1 --model unsloth-ud-iq2_xs --max-tokens 2048 --timeout 600
 ```
 
-Save the returned JSON with the SQLite archive and record hashes, environment and source revision before interpreting the result. The currently known endpoint returned 401 (`missing or wrong API key`) on discovery; the documented environment variable was absent. Its served model identifier has not been reverified. No live call was made in this iteration. The command above is a proposed invocation, not a successful execution.
+Save the returned JSON with the SQLite archive and record hashes, environment and source revision before interpreting the result. The earlier discovery attempt at port 18500 returned 401 (`missing or wrong API key`); the documented environment variable was absent. The operator subsequently supplied port 47831, where discovery and the first live trial succeeded without an operator-supplied key. Verify the endpoint and model again before future runs.
 
 ## Local verification and limitations
 
-Scripted tests verify that the request is committed before the participant returns, the candidate revision is committed before evaluation scenarios are created, invalid proposals retain their raw content without evaluating the holdout, and the fresh evaluation phrases have no exact overlaps with earlier datasets. All 21 local tests passed (16 workbench/inheritance/lab/mechanism/participant tests and five R01 tests) in the approved environment. The CLI help was invoked successfully. The shared HTTP request function in `continuum/lab.py` now accepts an experiment-specific system prompt with its prior default unchanged. Actual remote response behavior remains untested for this new protocol. The prior control run's exact source is preserved in commit `c1de2ff`; subsequent validation hardening rejects oversized numeric inputs without changing valid rule semantics.
+Scripted tests verify that the request is committed before the participant returns, the candidate revision is committed before evaluation scenarios are created, invalid proposals retain their raw content without evaluating the holdout, and the fresh evaluation phrases have no exact overlaps with earlier datasets. All 21 local tests passed (16 workbench/inheritance/lab/mechanism/participant tests and five R01 tests) in the approved environment. The CLI help was invoked successfully. The shared HTTP request function in `continuum/lab.py` now accepts an experiment-specific system prompt with its prior default unchanged. The live trial subsequently verified the successful response path. The prior control run's exact source is preserved in commit `c1de2ff`; subsequent validation hardening rejects oversized numeric inputs without changing valid rule semantics.
 
-The implementation permits one participant-authored variant of a constrained developmental mechanism. It does not yet support participant-authored executable code, autonomous mechanism revision after feedback, novel cognitive structures, or modifications to the model's own parameters. A later evaluation of revised rules needs new held-out evidence. A successful first trial would establish only a narrow participant-proposal and evaluation lifecycle.
+The implementation permits one participant-authored variant of a constrained developmental mechanism. It does not yet support participant-authored executable code, autonomous mechanism revision after feedback, novel cognitive structures, or modifications to the model's own parameters. A later evaluation of revised rules needs new held-out evidence. The first live trial establishes a narrow participant-proposal and evaluation lifecycle, with no improvement over the selective control.
