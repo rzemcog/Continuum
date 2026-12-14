@@ -146,8 +146,8 @@ class Lab(Population):
         return self.history()
 
 
-def chat_decision(observation, endpoint, model, max_tokens, timeout=600):
-    payload = {"model": model, "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": canonical(observation)}], "temperature": 0.6, "max_tokens": max_tokens}
+def chat_decision(observation, endpoint, model, max_tokens, timeout=600, *, system=SYSTEM):
+    payload = {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": canonical(observation)}], "temperature": 0.6, "max_tokens": max_tokens}
     request = urllib.request.Request(endpoint.rstrip("/") + "/chat/completions", data=canonical(payload).encode(), headers={"Content-Type": "application/json", "Authorization": "Bearer " + os.environ.get("CONTINUUM_API_KEY", "local")})
     with urllib.request.urlopen(request, timeout=timeout) as response:
         body = response.read(262145)

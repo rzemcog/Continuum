@@ -33,7 +33,7 @@ def validate_rule(rule):
         if not isinstance(values, dict) or set(values) != set(FEATURES):
             raise ValueError("invalid rule features")
         for value in values.values():
-            if type(value) not in (int, float) or not math.isfinite(value) or not low <= value <= high:
+            if type(value) not in (int, float) or not low <= value <= high or not math.isfinite(value):
                 raise ValueError("invalid rule coefficient")
     if not any(rule["weights"].values()):
         raise ValueError("all weights are zero")

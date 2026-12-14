@@ -17,7 +17,7 @@ class MechanismTests(unittest.TestCase):
         self.assertEqual(choose(options[:1] * 2, SELECTIVE), 0)
 
     def test_schema_rejects_nonfinite_and_extra_fields(self):
-        for value in (float("nan"), float("inf"), True, 5, -1):
+        for value in (float("nan"), float("inf"), True, 5, -1, 10**400):
             rule = {"weights": dict.fromkeys(FEATURES, value), "floors": dict.fromkeys(FEATURES, 0)}
             with self.assertRaises(ValueError):
                 validate_rule(rule)
