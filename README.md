@@ -24,6 +24,8 @@ The [R03 inheritance pilot](experiments/R03_INHERITANCE.md) integrates persisten
 
 The [model-directed laboratory](experiments/LAB.md) connects a live Qwen model to the inheritance substrate. The model formulated research questions and criteria, compared donors, inherited a learned component in a separate branch, and selected that branch across a restart. Held-out routing accuracy increased from 6/9 to 9/9 in one pilot. The learned capabilities are small text classifiers; the model's own weights and developmental mechanisms remain unchanged.
 
+The [R07 developmental rule controls](experiments/R07_CONTROLS.md) make a small class of developmental mechanisms executable and versioned, and compare fixed and random donor-selection policies across varied scenarios. The control experiment finds a trade-off between acquiring a target capability and retaining earlier capabilities. No live participant has proposed an executed rule yet.
+
 The initial implementation language is Python. The repository's working language is English. Neither choice constrains the eventual internal representations or architecture of experimental agents.
 
 ## Start here

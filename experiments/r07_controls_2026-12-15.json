@@ -1,0 +1,4094 @@
+﻿{
+  "rules": {
+    "selective": {
+      "weights": {
+        "target": 1,
+        "retained": 1,
+        "recall": 1
+      },
+      "floors": {
+        "target": 0,
+        "retained": 0,
+        "recall": 0
+      }
+    },
+    "target_only": {
+      "weights": {
+        "target": 1,
+        "retained": 0,
+        "recall": 0
+      },
+      "floors": {
+        "target": -1,
+        "retained": -1,
+        "recall": -1
+      }
+    }
+  },
+  "rule_versions": {
+    "selective": "5d7589abbb4dff4d3f9c01f036bd2cdf523e793fdb7518e7df50a2a7eb5f62a1",
+    "target_only": "628d57e437825eb7b5582633d8f68bb70edc4cc5a2dd0635b422fbc72ee6d765"
+  },
+  "candidate_origin": null,
+  "datasets": {
+    "development": "7aa352e86ef64735da9e404c00c01e1e2b833186ca7c100ee7419e5fb722183a",
+    "calibration": "a26f7d68dfefe7b87b15a6c925bccf6920e9b8d5a53f6532529cbca82c3dbb13",
+    "confirmation": "0dcddd153d3205ee9273873edc6abbae642f7a79e01948597e85e6343b199aac"
+  },
+  "calibration": [
+    {
+      "seed": 0,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "4214ec9a10d0c497c7bcb9bf46e767c40cb9e8cc4b801a68d457138458bc7110",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "bafb374551adb9c12781ab2606ec8396d46315475ed5595d60060df4fcb3766a",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "6add3842fc5d692f7cbe7baec8b75699a68d371f3c49b0cdc0e116f276b2984a",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "d9ab737e558ee41ccdd4a53b74ebcf6b7db00583e53ad865db403ce99a78471f",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -1.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 0,
+        "target_only": 2,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.0,
+          "search": 0.6666666666666666
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "target": "search",
+      "options": [
+        {
+          "revision": "14d91010862554b28694ab4ec521db17ad645ca800a3ff66d516063f59a15fd8",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "345a732dec1044510c4b53a0566e9e1199e1665fcc73bb506679692478d170b9",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "c8d7db3365e99d1553484c0c8bebc3cba1e6d71a749c059475763de5f3f90702",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "9ca3151d87fc81d1018437519cca0064f710d21419c059a08ef39f2b973bc300",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 0,
+        "target_only": 2,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.6666666666666666,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "369684dece0b95b849429aeb65728bb7118369718e3361349cb2a418fbdba947",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "0bced4deb5a39cc768925f2fab4a0822ac2df33cef328528ce71830774f08630",
+          "delta": {
+            "target": 1.0,
+            "retained": -1.0,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "da0f810d3a880a58778ba04f4236f9523c1415596290be664cf530bb9dbac0b6",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "5245bbf7c50cd506c0fccdfd294e3220cd8630e261116c4d7ad4ce3c2930be1b",
+          "delta": {
+            "target": 1.0,
+            "retained": -0.5,
+            "recall": -1.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 1,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.3333333333333333,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "target": "search",
+      "options": [
+        {
+          "revision": "4b69feac7765b827214e8738482136bf8396b0c8b3c45caf656277a66e07d174",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "dc5483c58f2cbed20bfe193abeef701e37e617b9e674e0383b9179cdd4d43a47",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "45ea81a9da3ad3f88eef681f0174ed9ee1216bef24757e35c4db7949e957bfa9",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "649da05f53bb6224852865bf9d10c3ba67a723f70fc3fcabea1e426ebbd3c180",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 0.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.3333333333333333
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "7f5f01f31e2c51358517bffd870f21f5e79cc65e767468375e34948b343ae105",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "dcd947f55c8518cdf106f64e9913c75db3546f4b5d3f4b43818a7ee17e236d06",
+          "delta": {
+            "target": 1.0,
+            "retained": -1.0,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "fbedf0da8b7c49bd1f75f841c1dc199ab0991e8520c33946d1f5de56590291cb",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "59ee20df6e6045b9a4b8328512201912f8f36c5fed40c757fb172c7a42270362",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 3,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "target": "search",
+      "options": [
+        {
+          "revision": "af9ca689ef0be64c8335dc985ab33826780cf5b97b721457def757e98e9afe62",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "bbcfc6d80812c19532f3901b11d929bafa4a3eae88dee6642845faf83f6d4d51",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "2242aaa80d950fe149baa189c77143fc050ca901ff43813d376e0debec62c9da",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "1ef876f505ba9c728fe30ca849b0cc89d510b74826422df60611f86b7e77428f",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "f5c994705329ae4fbf227c0c4757af74dcfaeed6cc38bc4eaf0c7eed11ae43df",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "250e40aaaaa245d9b0766232254f958ddc35796ee8bf0a495f97549c7480653e",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "af5631d8b1be5a74126248c4d41c69b6084e5c9b93a5e5c07e2a225a55179233",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "d3b7e257c08b2d6b138a9712b5727ef161ba91de47b151ebbd048f4c7729b435",
+          "delta": {
+            "target": 1.0,
+            "retained": -1.0,
+            "recall": -1.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "target": "search",
+      "options": [
+        {
+          "revision": "a28aae2d34c69ea7015cf21e9efaa3dd0d4c819f82d3aa6683eca9033b3e4b2f",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "ad9fc1f2f82706550de591f2a01ca36eef718a2133a7b5686cf484b7f7362fce",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "4db64493d91784f3ce05ed17abe7f41152cff26b3d9a896c094f2bc32ca4a15b",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "f37db8a56dc88fb50c7e5af63059781f4d319f52b6c168268c72a9274dcc25cd",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.6666666666666666,
+          "search": 0.3333333333333333
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "6def49e1429529db419b9a31136abadb7bbd42a2fb5ca1e38081a3ae3bcd1bff",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "922bf7b0ae868f58b6dc6a23fc10ae2d1c4b8e99d9a464bc94d130e72c09172b",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "6eb05283d358420215c828d71ad42a378e0aceb69b6bf7c2905512510d76bb7a",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "fe6147442d37e9be18e48700c50660ad7215226123d04c74a18a5ed029d3784a",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.3333333333333333,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "target": "search",
+      "options": [
+        {
+          "revision": "b77dc939f36eaf2c76c78e9c20fefa603f78be0acac4fa1bb9b26fc2ab70a842",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "b83075129e64e76255f664dc86547888f08a62aacfe64dd183856a567006f74b",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "e24c95fb699332c4ecd622dd7427f956243b6fef272dbca9c556ad6bc2e6da24",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "d93d6c450382d9a9b7b62c634b7998965c31dbab3995844a66baa0d8dee63875",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "7c916aeec5984d7551e99a8298dc3c7153270034a62ebeec55620aa55cf4d0f4",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "3caa7dbf56256b32af734d6593754bc2b183b7b35cf09680f9df3b9f7dd15736",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "aceddb7f088ce623173362c747ed550df65ae27f0b1d2d9aa3a96b3667daba93",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "945d2fd4ba6b7d7ba399dc6dec598af30b351c2b7e4d2dadbac28052dcc56a88",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 3,
+        "target_only": 3,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.3333333333333333,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.6666666666666666,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "target": "search",
+      "options": [
+        {
+          "revision": "0f2c1705f7e05ea2621cfba9304c5b3f948323952085d7a468b0db2fafa9b945",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "27dd4db8b1f91ae6828f0276a4813a8207e5a188e33d9381064d93b38731fc9d",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "bccf94d1148e96cb0cfc9ff791eeff5badad0110968f113ead9b94f2724b73d0",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "278524d9b44a1e6c2d08a5db81d27a205badfe84c5a59bedc17c27cd328b26fd",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    }
+  ],
+  "confirmation": [
+    {
+      "seed": 1000,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "f6a3127b0cae1ca200f282e36bbed705245205d411139988c9857ae9558e0050",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "1ca99a4f1db003101187f34020c66b8c2a5b35b19ba7e3656f60583c99a277a9",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "caa4bf6190a0d94a71fc7c53dd0442b8ac56a2a2e453ad39572f1b7355bc43f6",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "912f571b4c05d9bddcebaff37f8de3864d68a4ed5ebfb15b4be52ee6d077a09b",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.6666666666666666,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1001,
+      "target": "search",
+      "options": [
+        {
+          "revision": "a00cf58207ec7a5140492f4235a80f501801f34a269185cf2e03b75870faf883",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "cf002e874da86ca5d52fd983446be12a2944c1aa9b7aa2cf9b8800886533b25e",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "cc30ce83c1b872e56e72f94a0ddb41c4c8469b1b27ace95808f6cd9967485ed5",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "636ffd198c3e394aa5d9e7d2fba4fa859cfe905241bd1184db5128d37cb42f66",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.16666666666666666
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1002,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "7a67807638c5e0041a4dab50482e9c6dd1801a79fa8c3c09b2ab3ecefac93fcd",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "ca24852df9898d271afc6135ce4d8c30a9f36167c543aaf30603126317c9c42f",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "2752db69bf8a587ac7b0155bae8efcbd6b2d1b48fe6fde66451c459dc11eb8fe",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "3d5e0e81cc22ad7d4c04e36397eedc7a83916389d70aae1de0a30b12612b4fc9",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1003,
+      "target": "search",
+      "options": [
+        {
+          "revision": "6cafb01bd9117ba9c5ed139cd954a0bd725f9d0840f18e345056666057c28ecd",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "f5f10f868ff5387b5b098f15bbfb00fc5d42a8bccb6e021008119cde5f17d647",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "2c1ab9a7e847a64439b25d0cc01b6cd033d655ef88392e3fb5d3a83fe5c30cfb",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "c4f8a0580506b442d5cac21f511cb12290ac1e66b5601839389341d2f94d0c2b",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.3333333333333333
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.5,
+          "search": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "seed": 1004,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "60662ef41a746bf7231beba7ee5bef5c795d844535d2425838d551f49ddad3c2",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "5ad7cca058650795dbaa33ffc39955988110ed8ddc65efd9e820cf1a3e35f60c",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "f63b5e93191565bc8cc472fa892c6fab8292c78cb04c45e3d1b7b8abb6198708",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "b1b0a41bf41a3b0f67a85ca72a36c5a814ec0c47758dd4e5a0bbc365c049cd35",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1005,
+      "target": "search",
+      "options": [
+        {
+          "revision": "838ed45bee8824810c96dc07f0c7e79eb53894e8416f1eed23cd01792e9d4210",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "39095818297fffdbf83ecdd2d0a2e2bcf5254d775c016326882ee1be77f6b284",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "144d746c7dec1205ec525eb79b171207d727454a74ccd706d01e92398c5afe23",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "f873dbf0975a80865b47e68b2fa008179a822ca220faf04528127011703d2b21",
+          "delta": {
+            "target": 1.0,
+            "retained": -0.5,
+            "recall": -1.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.3333333333333333
+        },
+        {
+          "calculate": 0.16666666666666666,
+          "recall": 0.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1006,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "520f287bf16686a7f2c077b2e515c2b6c0517a22aa67687987d37da4cecf5468",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "4baf3ecbee8bff927884201d894610f92b141dbee188618442ab4c819d1feffb",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "2495b2f6b05fce29eb5257bf0eee9be0da17b76121d82c51a49b61b4badda53b",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "7afb85aaab97353931cbd8eb5d82d9a2aa2dfbc0c3c0a7920430a30e26aeb30f",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.3333333333333333,
+          "recall": 0.8333333333333334,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.3333333333333333,
+          "search": 0.8333333333333334
+        }
+      ]
+    },
+    {
+      "seed": 1007,
+      "target": "search",
+      "options": [
+        {
+          "revision": "3a7e61eeb39c74c88271822c31a3ab27d0f924d3f66126370b4ee9669e164fba",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "4bc34808e02bfa44bfb80cc35e6c94754325150b79eba6a74887e2a6f8804492",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "65285c7aa06df82472eab34d475aa4538ab9abf01cc89c9c2f698b915c66ac40",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "729e04b198205f782335dba33a06e96cecbe5f027e9f91211fdf700d12a757a1",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 0,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.6666666666666666,
+          "recall": 0.5,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1008,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "e05b357b33202ddbf787559c9f618ea473a3b178c5e4fb2969f9fc6ce0b94c4a",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "45daf66a59679f2891ad6f145aa38e3b29e39e1d4ce7d825839105d50f06ceef",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "1b17e712ff795ee6a1069db496298636c665bbbc9bf75bbedf321e808334d347",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "add8511c4cba1a57480b60f6630fc8b1e490d2d74cf863b4b78553ba6f300179",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.6666666666666666,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1009,
+      "target": "search",
+      "options": [
+        {
+          "revision": "0c1a0214d165c239a48b122ac53596d58a78df76f943281e596cea6cdb533b40",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "fc0c7674e649ed57a383796c1aeeec924718bb811a8bb5dd51753f1a2f362ee3",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "7a253048fe3efaf7a44a3d517306fec09be99ae038a81037850a6f38317e9a0d",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "79941c2636f982339abe9924429d6f6d0560229bdff1f2eac7f8c04453e88713",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.8333333333333334
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.8333333333333334,
+          "search": 0.5
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.8333333333333334
+        }
+      ]
+    },
+    {
+      "seed": 1010,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "94a26db0680d8ff1c0dddda398cc8c07830e6535c77fb166f42d2ee80c564100",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "e150636a249f870618f6af7df289fbe809be06de418adca48ee5a24c4fe9a6aa",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "67cededdbbff12eef784f27e5ea6129b56bb83bbfabdaff5c15ce2b40a58e1b9",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "02a07c01f5ecaadacc2ca5e08a8d8470dd369e6e0ff23a0abbe486cec2864257",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 1,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1011,
+      "target": "search",
+      "options": [
+        {
+          "revision": "f1fe7f13589f662880d129893edfd6afe85a04d8f0ac7fa02c496f731abd321b",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "856d345020a485876e265fdffacd543361301d04ec2dc0f7249c17c77aa6b2b9",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "87b38a34d151b22c0fc6704e97cfbb05ab01aac96d545d4469e17ae3603d7fef",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "00eaeed9b21bbc4a318ce0bdf45feb7d67f6777cb1fff048fb14acffce1ab590",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.5
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.16666666666666666
+        }
+      ]
+    },
+    {
+      "seed": 1012,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "6d8ca3a0b0ef9458272a872589f3fa830528a66b818318a7d813ea94441cafe3",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "e9e6f85f970e921f0e7e4cb041a822fb5d5498f53df6b79af95bc259d6853f86",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "6b5c40a7706c451407c1c7fb7bf3781c83665633aa2d9b5089079738a3ab92b6",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "485006fb1074ed018a97daed1961e8561f7eb5fb1546212d86618302db247f4c",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 3,
+        "target_only": 2,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.16666666666666666,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.5,
+          "recall": 0.6666666666666666,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.3333333333333333,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1013,
+      "target": "search",
+      "options": [
+        {
+          "revision": "ad04ddc3df4c0f7f4ffc1aea1da473d781ee5288689817967b5834fbf102606f",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "a2b24ac8bdd8d214530cd28773c4cc2181ce1f9bb1dc72658c27e88be3551d7d",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "7a1ec04d564da001641c013261bf9a0c1dd305bea42269e07bc07adb91c304a1",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "d39bac1eb1688fc8a1fdf60624df4203aabf97973f053e9c8efb2798a2273bdb",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.8333333333333334,
+          "search": 0.5
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.5
+        }
+      ]
+    },
+    {
+      "seed": 1014,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "3e5504596df975fead5d412ba487b063e48a398bf4356c905df931f0e72eecce",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "5f5dde1f7b78a02cc4315164b6071cf5368b3450ffe9c4dbbed5c465117b6a64",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "fd20f61133ba3d566755e6bbb4647006ee58a3df2244d40779f5447724b8f9c6",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "973b8a222f02d85414c6de03bea1774c71f47c3f91b41026facaa4ce8468dbe4",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 1,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.16666666666666666,
+          "search": 0.6666666666666666
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1015,
+      "target": "search",
+      "options": [
+        {
+          "revision": "3ff90f26b9389fbf24b59e9677f73bfc0769cca76eae4fe2fa4345cb21708ead",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "aa4d4353becfec9e536e5f0848bb797fe29c1976ee23c2d4458ceed47674f24c",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "7c66b64a47ea8bc119883465bc3fffdf55506629e74468858905bb971e7002e8",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "28ea1fb52f6023ecbea702e9dfe5191cc005a731a7142c7787ac52b4f2a6c629",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.16666666666666666
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.16666666666666666
+        }
+      ]
+    },
+    {
+      "seed": 1016,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "a88803b2ab2b3d5ce53d92389a183f75f936a71c374c9315a0608a97cc6e5668",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "706840494d2a13b3c35eac722d74f23646955bdb5410d7fa0312f7f3f6d88bf8",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "8dff32824a1c28819e804b9c5bbcf1792124edb35d24c660cd75af712350aa59",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "da837d9e989a97e9e44b50b0108d37d4d19636c9b72cafa84d7d6181bc8672d9",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.16666666666666666,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1017,
+      "target": "search",
+      "options": [
+        {
+          "revision": "a3d50c62bc208b99cba8393673e5731f27cfdd74c69aaafc8ad00ece1c0b8dbe",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "555686114986d1155ae23fcb4f80689b8ed58ee639264ea2aa642caf7ae704a9",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "ed942cd65790329e209c5ebf81822f0d67f6fcf1f3ea128bc97ffc76dea566b2",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "98f323fceece76496dbced60c439553c905c8e1d31c3b70bef24aa133138e7b8",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.5,
+          "search": 0.6666666666666666
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1018,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "e843c386e5b53f6836558f4f475ba1296c9d850aa038bcc0ec889dca86d98814",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "3c5e798d6b6546854a11aca65803172362b27c3350f0bedb7d1392fea97fcf52",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "d35ae917705a9da524a8dc8cf25d1c225dfb1be35fe43e924ff4a7efd2330b44",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "18cbb5ed26198d7e56919bae8dd21e122684c0c9e5ae8943c07bf70b7d423534",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 1,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.16666666666666666,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.6666666666666666,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1019,
+      "target": "search",
+      "options": [
+        {
+          "revision": "ac75d6fa4729b91c82c58ba4e54b800d3deed2341065237b680f18ffe2cb716a",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "6b5e43beff688fecae8c3892865ffde3a4106adc5107bd1521c27d403ccc0fc9",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "871a7bc7625d9f4bfec99660eb084d924c2b8bc655d2d5ffcbb3589f5268d3ee",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "17d6f0b43095e4b5a0554888b465607a8a8bda63deb1973bb23c971e965e0ebd",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.5,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1020,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "ae7f5a91e5afe49dadc2ec71ad6ad11a40c54bfe93a85932a814f0e8f4235e52",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "b28ea97b06ee9ad385ebd0f69920024f1902955028ad558e5f80253076229b24",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "82db80db2a2ed9766c88c8ddf6b2078021e7cbb8205b6c0ef98b1990b1a11656",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "e22900f794b8ae68a0082928da573539768612f155f876cdc2a69d037cfc87ce",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 3,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.3333333333333333,
+          "search": 0.16666666666666666
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1021,
+      "target": "search",
+      "options": [
+        {
+          "revision": "a642e77188375c286054b7d3a8cb1d4a548cfa9e826424108ad8db1f164babfd",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "33dfcf84894b8525cb0a32e469097fc6f9509e735fe8a1ad8dbb9e9ca72d162f",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "f027d1a1c605409965b06c196fbd7cbed09a87c6933ec25e3d4e143e48a27385",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "8cf85ef3ec8e0163ddc7fb011695226c6f26d1a78fbc3803446ea31395297ebf",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.3333333333333333
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "search": 0.8333333333333334
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1022,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "47783dcaae93fb5036a731e9556a6e9d6f96c831524d72cf576a6301a8bee3ae",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "b2431e7c3828b6557a9cbb1806a9ec4ce4f8e31d95c29d779d4f9a1d953283d8",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "e08e6b6f8dcb21a54a0c6ec6b5d54cdb7fa81e67f8085f4c543b4bc975468190",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "7564e0843447c4f5dea44c277410ca52be7502d1bcc2072dcfb30a8f57e777e3",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 1,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1023,
+      "target": "search",
+      "options": [
+        {
+          "revision": "e5e12505043727f5435569da81a3c547866103efdaa43fd989f12a3562067d0c",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "f93e10d59dbd87a72fbc0662e26b61c70f975450c6197138b8471d2796e3a364",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "6242ce1061ff78dcee79f5d14bfc78e61bbd133f746e7cf919122d05f5f44fe7",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "6135be352397f3d0a52c70c4f05044473eaddf6ba9b2de92938360af794dfe9c",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 3,
+        "target_only": 3,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.5,
+          "search": 0.5
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 0.8333333333333334
+        }
+      ]
+    },
+    {
+      "seed": 1024,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "6b0fdc261cdc5b51fee6463b30c8fcd9a91f4b178c8a849ae67cadb3da951ac1",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "33223966b01ed91f2e281f93ce167c1ec7432121a80e2621b8c3862be898f593",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "e04a6f45fb867af51c7eb6acbe6633b6c9c097f5df62da81bf1ecba25d49965a",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "069d2f6967d5cc2636babfab9fb82c9c830f10b549dcb08682cbfd7326fcf186",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 3,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.8333333333333334,
+          "search": 0.8333333333333334
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1025,
+      "target": "search",
+      "options": [
+        {
+          "revision": "6fdcf18db28e1c66a78bbc655de70a9c647c46160f21595e0a2f9ce751d49fb8",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "a58714b6cb3cb3c4a22ed06570ffac810b3efec93360e47ad23f13e5c0e90468",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "2ac59160a8f34dd2a70dc3d014dcca3ce95e4ea356e5b9f37ec5c0e3547008d0",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "8a32d2997995fb3a0e4fae688f00e5343c6373da176706369b01d98fcc4e6d74",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.5,
+          "recall": 0.3333333333333333,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.3333333333333333
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.16666666666666666
+        }
+      ]
+    },
+    {
+      "seed": 1026,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "20f1b16d1677cec0bb74dd803eb0074851b5a0df173508c70fc7b0fa279ed26d",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "d4409a48549b0148faf2c9ea649b91ac5d6d40175b7c25ecf9c72d0e433bc5df",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "653a9d1c35974bf835daec0113a381f3020bb3d2d80e9b8c4aff0db0db1babcd",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "b8d38c71e118b3b0798892a65fb12aee1b43e4b078cd6795563a4a00725b742d",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.8333333333333334,
+          "search": 0.6666666666666666
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1027,
+      "target": "search",
+      "options": [
+        {
+          "revision": "71280c6ee7f5e48c7ae136204dd40c6b6d078582f66ec9932f762a69f60bd872",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "0c2d068fc2e6107857778c8624cd6a3f77d771cb260bf03c5d349452690d8391",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "4066e205213446bf0ddd087aed2187523607cf307394c5c4e571a0fe90ffbf80",
+          "delta": {
+            "target": 1.0,
+            "retained": -1.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "81e158efa322993c516fe13a79f9431f1be3345b09ae0e6b1a1ac963b192e1f6",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 0.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.5,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1028,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "7c44415b264bd8902f6bfb09e5da57226a0a1a88873ce6ac0698169867bbc9dd",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "3f70bd17e8b0347e0e040c32f9957a4e459e88ae35ae1709c7138f622467183f",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "fff8c18b2b3befc80fd301aa06a065b6eb6f39a2dc216d4f63d4628cefa69373",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "dc02fd04ced96652b12383c4b51eec61778e4137d4d390c042b3ab69fb23844a",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.16666666666666666,
+          "recall": 0.8333333333333334,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1029,
+      "target": "search",
+      "options": [
+        {
+          "revision": "ec1c245c4713b71e99c8a151c3577f30b3f55fa5f02a2e9f77d3278c8953a581",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "1578eb7f026e2046691c0c1a095d04c6a0e619f1ae0ae5e072a7e2e505ba0f70",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "f2dfab848013573c86e041c96dd2c55cf45debfddd637227ed0d4db6f4d6aca1",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "d4145d24930d77a3b92f144bda90ad1da654b33ba3ed78c9b29cde4fa0c886d1",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.8333333333333334,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1030,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "b78119d18fcbae23532edd586f4cf4781f47afc714a51088a3f0585ecb4e3ab5",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "ed8a6c558b0c1888a16449e57b9f37585df1596d0e1fe353c037241c0b965351",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "6e0e0f138b03e511b1451c02f74cd9536d8cb2cd70fe9f06743000e24d690364",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "94bf1d9f1d9fa4d2da501e8736659c997d7d12113a95294e35424e9cbbc51e36",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 0,
+        "target_only": 2,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.16666666666666666,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.8333333333333334,
+          "search": 0.8333333333333334
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1031,
+      "target": "search",
+      "options": [
+        {
+          "revision": "97508d4f801f1eca0cdfca600b8f8bb1133c1c579f6831231e0fb0608e362f70",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "780602f6df7dc7273eec3090bc17d0e8280da87b8813fafef32d40b860ae765d",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "8b988663a057575a0d5c9818a20996bdc816d7d905a89241fe8428939bf78bd7",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "3e7b4c6492cf3c2c16a6fdb7b103c81056abf5db1cfa750d6d2403e56f90b3fe",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.16666666666666666
+        }
+      ]
+    },
+    {
+      "seed": 1032,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "634dec03ca1bc7bea4f68036b57ae98da8794b30cb68dbf6536160127d72a46c",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "44618e64736c6ecb04e08b4decd10c3477e33ef84c6e59da017053561cc88eef",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "b48648de60013bda49c2dedd67857731d0a8bc0d82c526e2795bd03d0e1f3201",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "95c7569422658e62d42909382134c979608bbe77a4eb4f27899b577ca931215e",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.6666666666666666,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1033,
+      "target": "search",
+      "options": [
+        {
+          "revision": "a6bd4d5ec336ff9a12645097d47a0b9605f1373bde8cbbbcc669301e11c1112e",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "1299e6c910371ae860c10b93a856299c48e91fa8ce34a9f5372518dd35b62b70",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "c0ca2428ccdd1703b6d01143fbf9e1d711b2d34941741df650089bfe89117788",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "a89574a9bb4270d4f598e9e0aafd0784942c9fd13d20abca8b9bb791d5be71d3",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.3333333333333333
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 0.5
+        }
+      ]
+    },
+    {
+      "seed": 1034,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "66ff92f0a2a06261b00cf6c2e83c05761c00d0ef9c875803fefbf7960b265530",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "6b4f62b8f832e8230528826a3f0b8fbfa23215623d8ef92fdf376cfc17dcc31b",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "638039995f5e4f5c9039d95471bc455b250c536a587ded0fed773d017ab07674",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "8da78f9afaa1e978dbd777e7fc86aaa7b25e9a639320c49ffbfcdf87f068f4b8",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 3,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.16666666666666666,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.6666666666666666,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1035,
+      "target": "search",
+      "options": [
+        {
+          "revision": "1f530ead36956f067e285c971c6e6e33d4be92773c46302466e56c4ebb63959a",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "5322d1a33dc10559b16e20e272922df68ad358f2ef41b72797abcafbe989aef7",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "56bb2b1875f369520deb640aec726dc1ee939e0366496a8a5b75a55b873dfeda",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "739d26e2a91d19c035305d71f64af84e8a3e25108bf3a49746c0d8d47b853117",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1036,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "edaca0eff89769882e0c800f4e2005574bb4942a6038c0390dbc62293a2d3ed5",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "36d5ee65f87a2bfcb2d63c57f6880556d343727c22103fbf0219fa5837fe9a50",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "7d863bec9520322949c2d80e01dd79951b1ec5a0bcc0040b324d1e2f527ee206",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "b7d794908b16c3504d9afc1808b8631f2902d4338a1b676958ce4dc6e062c236",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1037,
+      "target": "search",
+      "options": [
+        {
+          "revision": "59d66a4e79291f48fd1d04802591832c73f6c1495fee277bbaa81ce40243f242",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "877439564717f89ec14f73df22f2c9ec084b3a5954824979504c73ba0bf57a3e",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "3d0e89008309cafcf49ef52787ab7e5adb80d2e12267bde7852bdaf783df1e79",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "4078a2bc9c2a502c73215fdf4ba2ef02d47d2f88a81f14f87356f828929569d1",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.5,
+          "search": 0.5
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "seed": 1038,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "6cb7d7244cf99c37496a7bc7a33331aa2a4e1ca1cc93c621c0827e6bf080b268",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "12f9143b3f673f1e9f8b91094120dfa508a95810c84b083ff9c78aed87542ee0",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "8fccf067f09d6925a7ee37d254950106450da4806ad7ff18c3c0a0cacec5cc4d",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "3b0ff8e12125dfc8b83f5c9d4767a6ea89e0c76f6a74f9cf50a75df3f7e46076",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.16666666666666666,
+          "search": 0.16666666666666666
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "search": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "seed": 1039,
+      "target": "search",
+      "options": [
+        {
+          "revision": "ab45e295ccb443f1f6e18434ef149bf8a0851bfe53a59b52beb2465dc137a34a",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "143d38d730b707e9ef6e6ff510214df97e97569f58890679cd01399e0acad113",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "fc2588b9fd3008bff78558a922223bd0a4b7dea5f098c6fc3636a5d4f2a0cef3",
+          "delta": {
+            "target": 1.0,
+            "retained": -1.0,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "7133ffb0edd0159a789f8760f3f52b68a5ce69e907f84edde4de9aa7578977ce",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 3,
+        "target_only": 2,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 0.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.8333333333333334
+        }
+      ]
+    },
+    {
+      "seed": 1040,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "1e8fb4ac6222765235e3e78cd65f6b0fb7f12cb16ee84caa25f6be9f288cbf1b",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "9527279a5f76d93e8cde27ffeb66d85a4925a7b49520c8b389649bcfc76c6b49",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "49c7e1405f97abaa56e2194e356612b774ac493b6f80397439efb1f19dfd0446",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "d968d8e31e6484d3a4080ced23306d824a1d0ffdd7e4da84851b81ae3dde5f6f",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.3333333333333333,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1041,
+      "target": "search",
+      "options": [
+        {
+          "revision": "5db3a85154879105c12bee9c56b4294bce454c544e5c019cc51896676df1d62b",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "b9beaccad6e2b905c489eaa292856e644462be552cde7ce143d5132358414b78",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "b30ebe6cae0b4cf941acebe606bbfe625a6bdcb72520319407f48509450abd90",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "03da328b3bc0e3917ae452053ea1b8da24c824a5830a296bc2c400c4c6b379ae",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 3,
+        "target_only": 2,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.16666666666666666
+        },
+        {
+          "calculate": 0.3333333333333333,
+          "recall": 0.16666666666666666,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1042,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "a2b0144d39ac0043075f46110d8f069ed2642bc0448a6d1bf94af16e8b317ec2",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "9b6252fa26de901f1d2271a2c29b97d8126145ddbb4f2b8e8546d4d4ea536b7d",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "bf4ed1dd7e36d42f6801007f9fbc26a33694da221a246134ef7cd42ca03fdf40",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "84d0131462db5e7a1ccc0bfbcc2ae0516f49394ab43ed2cedd3c468b1885281c",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 2
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.3333333333333333,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1043,
+      "target": "search",
+      "options": [
+        {
+          "revision": "d550f65b1c5618ff45c0a692e9b714ea92f4207d3233ff050f5e4d929c5488d2",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "ea0e86a4ad056a7b6b581546f00f0c6ba4716d8e36240114ea27272bef90511a",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "b29b96596a95bb3697fcce5ae142081f95614417055501791bb3dbcc6a279151",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": -0.5
+          }
+        },
+        {
+          "revision": "ffa6f926765e7b4971b3843a60977de55efc3a976ee2d0ff96e4bfbfb3af110a",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 0
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.5
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 0.3333333333333333,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1044,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "bdd295119f86f874668944871a26cfbd742d54455cfe3f9ea8dd9beab1c6f00b",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "e426fc79ea9849d1d76667c9eeb447e2066b72d1f0428465dda6068dd23772f5",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "d13d24817b99950a4eeb77db6856396a2b8b6daa126bd0b32f2e787a116220a9",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "87b380884bdd4783bd8092ddbda62a3ef08d1e53465d3f60e7a448f95b095444",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 2,
+        "target_only": 2,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.16666666666666666,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.8333333333333334,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.5,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1045,
+      "target": "search",
+      "options": [
+        {
+          "revision": "e422d0aad8d77b85a714980f028ee828627ecdb22f3e772699ae8409cb863293",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "979c82e72ed786805ce1733c83c85584de2c0e965c4f2f9f37c8871ae5d1d60c",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "1c9b534f711702759a389badaf4e53ef30acf1283fa670c4eb1aa2fee95fb389",
+          "delta": {
+            "target": 1.0,
+            "retained": -0.5,
+            "recall": -1.0
+          }
+        },
+        {
+          "revision": "b6817cdec77c20e7b438f8adec5ffa810657fc58c222d5d99711ea358b19a455",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 3,
+        "target_only": 2,
+        "keep": 0,
+        "random": 3
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 0.16666666666666666,
+          "search": 1.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1046,
+      "target": "calculate",
+      "options": [
+        {
+          "revision": "53e7ec89d5722ecb55a22d10d0165a6723a67c3787e029cc70eaeb6058013317",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "c01dbd83dbf8513ec7ad2b6491303ad9a42e82cd7e559322cce7204b79621cc8",
+          "delta": {
+            "target": 0.5,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "2e1864861c302832aa61b83224a836e1c7c5235a1ae8931136abb674f6f15bef",
+          "delta": {
+            "target": 0.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "2654656d6c06bb2d820a37e0c44900a04b40b696e9a6930d53d621de263a01bb",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 3,
+        "target_only": 3,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.0,
+          "recall": 1.0,
+          "search": 1.0
+        },
+        {
+          "calculate": 0.5,
+          "recall": 1.0,
+          "search": 1.0
+        }
+      ]
+    },
+    {
+      "seed": 1047,
+      "target": "search",
+      "options": [
+        {
+          "revision": "62fe90093fd668e0c3349f5f7816a86151f7c3d5c3863c0149e0a5c391bc4f61",
+          "delta": {
+            "target": 0,
+            "retained": 0,
+            "recall": 0
+          }
+        },
+        {
+          "revision": "07b1f0af834f90ce8e6c8aa8549f8f565a33c31ba858b25a51c06274591955c4",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "705ca45db935dbc0c805973b1c1d44f4aacc5d617f13bc488f6d864470f56890",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        },
+        {
+          "revision": "c66b250f79e8a595929b2eca7d98da6388a699a3a2a064ff0d81ee436f0b110b",
+          "delta": {
+            "target": 1.0,
+            "retained": 0.0,
+            "recall": 0.0
+          }
+        }
+      ],
+      "choices": {
+        "selective": 1,
+        "target_only": 1,
+        "keep": 0,
+        "random": 1
+      },
+      "outcomes": [
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.6666666666666666,
+          "search": 0.3333333333333333
+        },
+        {
+          "calculate": 1.0,
+          "recall": 1.0,
+          "search": 0.0
+        },
+        {
+          "calculate": 1.0,
+          "recall": 0.8333333333333334,
+          "search": 0.5
+        }
+      ]
+    }
+  ],
+  "calibration_summary": {
+    "selective": {
+      "class_means": {
+        "calculate": 0.8055555555555555,
+        "recall": 1.0,
+        "search": 0.7777777777777778
+      },
+      "macro_mean": 0.861111111111111,
+      "target_mean": 0.5833333333333334,
+      "retained_mean": 1.0,
+      "adoptions": 10
+    },
+    "target_only": {
+      "class_means": {
+        "calculate": 0.8055555555555555,
+        "recall": 0.638888888888889,
+        "search": 0.7222222222222222
+      },
+      "macro_mean": 0.7222222222222222,
+      "target_mean": 0.8055555555555555,
+      "retained_mean": 0.7222222222222222,
+      "adoptions": 12
+    },
+    "keep": {
+      "class_means": {
+        "calculate": 0.5,
+        "recall": 1.0,
+        "search": 0.5
+      },
+      "macro_mean": 0.6666666666666666,
+      "target_mean": 0.0,
+      "retained_mean": 1.0,
+      "adoptions": 0
+    },
+    "random": {
+      "class_means": {
+        "calculate": 0.6666666666666666,
+        "recall": 0.9166666666666666,
+        "search": 0.611111111111111
+      },
+      "macro_mean": 0.7314814814814814,
+      "target_mean": 0.3611111111111111,
+      "retained_mean": 0.9166666666666666,
+      "adoptions": 8
+    }
+  },
+  "confirmation_summary": {
+    "selective": {
+      "class_means": {
+        "calculate": 0.6701388888888888,
+        "recall": 0.96875,
+        "search": 0.6979166666666666
+      },
+      "macro_mean": 0.7789351851851851,
+      "target_mean": 0.3923611111111111,
+      "retained_mean": 0.9756944444444445,
+      "adoptions": 46
+    },
+    "target_only": {
+      "class_means": {
+        "calculate": 0.7013888888888888,
+        "recall": 0.8055555555555555,
+        "search": 0.7291666666666666
+      },
+      "macro_mean": 0.7453703703703702,
+      "target_mean": 0.576388888888889,
+      "retained_mean": 0.8541666666666666,
+      "adoptions": 48
+    },
+    "keep": {
+      "class_means": {
+        "calculate": 0.5,
+        "recall": 1.0,
+        "search": 0.5
+      },
+      "macro_mean": 0.6666666666666666,
+      "target_mean": 0.0,
+      "retained_mean": 1.0,
+      "adoptions": 0
+    },
+    "random": {
+      "class_means": {
+        "calculate": 0.5868055555555556,
+        "recall": 0.9548611111111112,
+        "search": 0.625
+      },
+      "macro_mean": 0.7222222222222223,
+      "target_mean": 0.2222222222222222,
+      "retained_mean": 0.9895833333333334,
+      "adoptions": 34
+    }
+  }
+}
