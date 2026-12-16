@@ -26,6 +26,8 @@ The [model-directed laboratory](experiments/LAB.md) connects a live Qwen model t
 
 The [R07 developmental rule controls](experiments/R07_CONTROLS.md) make a small class of developmental mechanisms executable and versioned, and compare fixed and random donor-selection policies across varied scenarios. The control experiment finds a trade-off between acquiring a target capability and retaining earlier capabilities. The [first live participant trial](experiments/R07_LIVE.md) executed a model-proposed rule through the [participant interface](experiments/R07_PARTICIPANT.md). Its choices matched the fixed selective rule in all 60 scenarios. Improvement over that control has not been demonstrated.
 
+The [R08 functional-capability pilot](experiments/CONTINUUM_FUNCTIONAL_CAPABILITIES.md) adds persistent executable capabilities with provenance, selective branch transfer and composition. Selective and unrestricted exchange both solved the narrow held-out composite task in 12/12 cases. The DSL grammar and all experimental choices were predefined or scripted, and the branches shared one SQLite archive. This verifies a functional substrate for further research, not autonomous capability acquisition or open-ended development.
+
 The initial implementation language is Python. The repository's working language is English. Neither choice constrains the eventual internal representations or architecture of experimental agents.
 
 ## Start here

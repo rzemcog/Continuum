@@ -1,6 +1,6 @@
 # Research programme
 
-Status: initial R01 experiment completed ([results](experiments/R01.md)); R02/R04 have an initial locally executed [pilot](experiments/R02_R04.md), with an exploratory R03 merge baseline; R03–R06 remain open.
+Status: R01 completed; R02/R04 have an initial locally executed [pilot](experiments/R02_R04.md); R03 inheritance and R07 developmental-rule controls have bounded pilots; R08 functional capability transfer and composition completed. Broader R02–R07 questions remain open.
 
 The questions below are independent research threads, not a mandatory implementation sequence. Revise protocols before execution when a confound or missing control is identified; record the reason.
 
@@ -62,8 +62,16 @@ Treat developmental mechanisms as experimental objects with provenance and indep
 
 The initial [model-directed laboratory](experiments/LAB.md) records mechanism proposals but cannot execute them. The [R07 control pilot](experiments/R07_CONTROLS.md) executes a bounded, versioned family of donor-selection rules and demonstrates measurable acquisition/retention trade-offs against fixed and random controls. A separate [participant interface](experiments/R07_PARTICIPANT.md) implements proposal, validation, freezing and evaluation with a fresh holdout; its scripted tests pass. The [first live trial](experiments/R07_LIVE.md) executed a participant-authored rule that matched selective control choices across all 60 scenarios. Iterative revision, improvement and broader mechanism synthesis remain open. Operator-controlled resource limits, external authorization and isolation are outside the participant's modification authority.
 
+## R08 — Functional capability transfer and composition
+
+Question: can a persistent participant retain executable capabilities derived from examples, inherit a capability from another lineage, and compose it with an existing capability?
+
+The [R08 pilot](experiments/CONTINUUM_FUNCTIONAL_CAPABILITIES.md) adds a bounded interpreted DSL, provenance-bearing capability artifacts and branch-level transfer and composition. On 12 deterministic held-out cases, selective transfer and unrestricted exchange both composed two capabilities and achieved 12/12 exact matches. Isolated and single-operation baselines could not solve the composite task. The fresh reproduction matched the committed JSON and SQLite artifacts byte for byte, and archive integrity checks passed.
+
+This is a functional substrate result. The grammar is predefined, synthesis enumerates fixed operations, and all learning, transfer and composition choices are scripted. Branches share one SQLite archive, and the evaluation covers one narrow task template. R08 does not demonstrate participant-directed acquisition, independent process transfer, novel primitives or open-ended development.
+
 ## Evidence record
 
 Every reported experiment should identify its hypothesis, code revision, environment, inputs, random seeds where applicable, baselines, measurements, raw result locations, limitations, and conclusions. Distinguish proposed, running, completed, and inconclusive experiments. Do not describe unexecuted tests as evidence.
 
-The initial R01 experiment is complete. A small controlled learning experiment combining R02 and R04 has been executed locally. Exact repository reproduction is pending verification. R03 recipient-side inheritance and R07 developmental rule controls now have executable pilots. A live participant has proposed and evaluated a rule with no improvement over the selective control. The next question is whether it can interpret outcomes and revise or abandon the rule, after checking that the decision space permits meaningfully distinct behavior. Other threads can proceed independently. No claim about emergent intelligence follows from passing these experiments.
+The initial R01 experiment is complete. R02/R04 exact-source reproduction remains pending. R03 recipient-side inheritance and R07 developmental-rule controls have executable pilots. The first live R07 participant matched the selective control and showed no improvement. R08 now demonstrates bounded functional capability transfer and composition, with no autonomous choices. The next question is whether independently persisted participants can identify missing capabilities, exchange them with provenance and compose them while retaining distinct histories. No claim about emergent intelligence follows from passing these experiments.
