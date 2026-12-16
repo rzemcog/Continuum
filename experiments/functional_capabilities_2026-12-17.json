@@ -1,0 +1,349 @@
+{
+  "experiment": "functional_capability_transfer_and_composition",
+  "protocol_version": 1,
+  "backend": "bounded_enumerative_program_synthesis",
+  "live_model_calls": 0,
+  "root_revision": "f553e2e95407c174cc2aebf92843be83c551682976f9e33eb15eb9f25972f3e1",
+  "training": {
+    "filter_status_examples": 3,
+    "group_sum_examples": 3,
+    "filter_category_examples": 3,
+    "heldout_cases": 12,
+    "digests": {
+      "filter_status": "edcc66b261ae48b22a3cb95a1b3fe2c43c24f352c7b4c049a880546268ed17ad",
+      "group_sum_region": "8b96b8f05e0c6d0a458ca3f30695f6aac39a9615126435907bef421c0130ec5c",
+      "filter_category": "b2a2177707dde968cfc83507e00ec7ae39fdd76545aa2b2708e5033279d0fb79",
+      "heldout": "dd254f727142b6bdbc852773cdd22f7fc8e860e46f79e9887b857c999a8017d0"
+    }
+  },
+  "learned_programs": {
+    "filter_status": {
+      "version": 1,
+      "steps": [
+        {
+          "op": "filter_eq",
+          "field": "status",
+          "value_param": "match_value"
+        }
+      ]
+    },
+    "group_sum_region": {
+      "version": 1,
+      "steps": [
+        {
+          "op": "group_sum",
+          "key_field": "region",
+          "value_field": "amount"
+        }
+      ]
+    },
+    "filter_category": {
+      "version": 1,
+      "steps": [
+        {
+          "op": "filter_eq",
+          "field": "category",
+          "value_param": "match_value"
+        }
+      ]
+    }
+  },
+  "single_capability_baselines": {
+    "filter_only": {
+      "passed": 0,
+      "total": 12,
+      "accuracy": 0.0,
+      "cases": [
+        {
+          "case": "heldout-00",
+          "passed": false
+        },
+        {
+          "case": "heldout-01",
+          "passed": false
+        },
+        {
+          "case": "heldout-02",
+          "passed": false
+        },
+        {
+          "case": "heldout-03",
+          "passed": false
+        },
+        {
+          "case": "heldout-04",
+          "passed": false
+        },
+        {
+          "case": "heldout-05",
+          "passed": false
+        },
+        {
+          "case": "heldout-06",
+          "passed": false
+        },
+        {
+          "case": "heldout-07",
+          "passed": false
+        },
+        {
+          "case": "heldout-08",
+          "passed": false
+        },
+        {
+          "case": "heldout-09",
+          "passed": false
+        },
+        {
+          "case": "heldout-10",
+          "passed": false
+        },
+        {
+          "case": "heldout-11",
+          "passed": false
+        }
+      ]
+    },
+    "group_sum_only": {
+      "passed": 0,
+      "total": 12,
+      "accuracy": 0.0,
+      "cases": [
+        {
+          "case": "heldout-00",
+          "passed": false
+        },
+        {
+          "case": "heldout-01",
+          "passed": false
+        },
+        {
+          "case": "heldout-02",
+          "passed": false
+        },
+        {
+          "case": "heldout-03",
+          "passed": false
+        },
+        {
+          "case": "heldout-04",
+          "passed": false
+        },
+        {
+          "case": "heldout-05",
+          "passed": false
+        },
+        {
+          "case": "heldout-06",
+          "passed": false
+        },
+        {
+          "case": "heldout-07",
+          "passed": false
+        },
+        {
+          "case": "heldout-08",
+          "passed": false
+        },
+        {
+          "case": "heldout-09",
+          "passed": false
+        },
+        {
+          "case": "heldout-10",
+          "passed": false
+        },
+        {
+          "case": "heldout-11",
+          "passed": false
+        }
+      ]
+    }
+  },
+  "conditions": {
+    "isolated": {
+      "capabilities": [
+        "filter_status"
+      ],
+      "composed": false,
+      "reason": "group_sum_region was not available in the isolated branch",
+      "composite_accuracy": null
+    },
+    "selective_transfer": {
+      "capabilities": [
+        "composed",
+        "filter_status",
+        "group_sum_region"
+      ],
+      "transferred_capability": "group_sum_region",
+      "payload_bytes": 430,
+      "composed": true,
+      "program": {
+        "version": 1,
+        "steps": [
+          {
+            "field": "status",
+            "op": "filter_eq",
+            "value_param": "match_value"
+          },
+          {
+            "key_field": "region",
+            "op": "group_sum",
+            "value_field": "amount"
+          }
+        ]
+      },
+      "composite_accuracy": {
+        "passed": 12,
+        "total": 12,
+        "accuracy": 1.0,
+        "cases": [
+          {
+            "case": "heldout-00",
+            "passed": true
+          },
+          {
+            "case": "heldout-01",
+            "passed": true
+          },
+          {
+            "case": "heldout-02",
+            "passed": true
+          },
+          {
+            "case": "heldout-03",
+            "passed": true
+          },
+          {
+            "case": "heldout-04",
+            "passed": true
+          },
+          {
+            "case": "heldout-05",
+            "passed": true
+          },
+          {
+            "case": "heldout-06",
+            "passed": true
+          },
+          {
+            "case": "heldout-07",
+            "passed": true
+          },
+          {
+            "case": "heldout-08",
+            "passed": true
+          },
+          {
+            "case": "heldout-09",
+            "passed": true
+          },
+          {
+            "case": "heldout-10",
+            "passed": true
+          },
+          {
+            "case": "heldout-11",
+            "passed": true
+          }
+        ]
+      }
+    },
+    "unrestricted_exchange": {
+      "capabilities": [
+        "composed",
+        "filter_category",
+        "filter_status",
+        "group_sum_region"
+      ],
+      "transferred_capabilities": [
+        "filter_category",
+        "group_sum_region"
+      ],
+      "transferred_experiences": 2,
+      "payload_bytes": 6731,
+      "composed": true,
+      "program": {
+        "version": 1,
+        "steps": [
+          {
+            "field": "status",
+            "op": "filter_eq",
+            "value_param": "match_value"
+          },
+          {
+            "key_field": "region",
+            "op": "group_sum",
+            "value_field": "amount"
+          }
+        ]
+      },
+      "composite_accuracy": {
+        "passed": 12,
+        "total": 12,
+        "accuracy": 1.0,
+        "cases": [
+          {
+            "case": "heldout-00",
+            "passed": true
+          },
+          {
+            "case": "heldout-01",
+            "passed": true
+          },
+          {
+            "case": "heldout-02",
+            "passed": true
+          },
+          {
+            "case": "heldout-03",
+            "passed": true
+          },
+          {
+            "case": "heldout-04",
+            "passed": true
+          },
+          {
+            "case": "heldout-05",
+            "passed": true
+          },
+          {
+            "case": "heldout-06",
+            "passed": true
+          },
+          {
+            "case": "heldout-07",
+            "passed": true
+          },
+          {
+            "case": "heldout-08",
+            "passed": true
+          },
+          {
+            "case": "heldout-09",
+            "passed": true
+          },
+          {
+            "case": "heldout-10",
+            "passed": true
+          },
+          {
+            "case": "heldout-11",
+            "passed": true
+          }
+        ]
+      }
+    }
+  },
+  "lineage": {
+    "status_specialist_head": "13755e06b38fe309b213d437b863caa0b92a3ef1f93ee0127742db483d26fbd2",
+    "aggregation_specialist_head": "3d6d4c3ff4bf2ac0921beaef0efc3c61d28f01efa1c2aece7f596928d3a1a6da",
+    "isolated_head": "31dfc2685eed95971e7ce52a459ebb70114aa510cbc86394e31daef3b6f23a66",
+    "selective_head": "1bb5806b07998fb5c60cf9ef4252b2561458cffe21ee317c4364b48bc20615ad",
+    "unrestricted_head": "2b71434b8541f0a3ecb982cde5bef52b42b909a6f15295cd108b174193ed3dca"
+  },
+  "integrity": {
+    "sqlite": "ok",
+    "foreign_key_errors": []
+  }
+}
