@@ -1,0 +1,8 @@
+﻿2026-12-17T02:19:50.975+05:00 | CHECKPOINT | R08 functional capability transfer and composition verified
+R08 code, tests and raw JSON/SQLite artifacts committed as 65e24c4d2224acdec02ad0f82e23eff800cd943ef362577c6469faf90064083f and pushed to origin/main.
+Seven R08 tests passed. Full tests suite passed 23 tests and R01 regression suite passed five tests after running outside the sandbox because TemporaryDirectory cleanup was denied inside it.
+Fresh experiment run reproduced committed JSON and SQLite byte for byte. Both archives passed SQLite integrity and foreign-key checks, with 13 revisions and five capability artifacts.
+R08 limitations: fixed DSL grammar, enumerative synthesis, scripted learning/transfer/composition, shared SQLite archive, one narrow held-out task template, no live model calls.
+Updated experiment record, README, RESEARCH and HANDOFF. GENESIS remains unchanged.
+Next research question: independently persisted participants identify missing capabilities, exchange provenance-bearing artifacts, and compose them while preserving distinct histories. Compare isolation, fixed selective transfer, unrestricted exchange, random choice and participant-selected acquisition.
+2026-12-17T22:53:17.3839261+05:00 | VERIFIED | R09 import now rejects malformed components and validates inserted artifacts inside the SQLite transaction; regression tests cover pre-write rejection and rollback. Diagnosed the Windows test blocker: tempfile mode 0700 creates inaccessible directories in this sandbox; mode 0755 works. Test-runner-only mode shim used; no test-source workaround. 11 exchange tests, 34 repository tests, five R01 tests and compileall passed. | continuum/exchange.py; tests/test_exchange.py
