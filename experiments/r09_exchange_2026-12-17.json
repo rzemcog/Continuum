@@ -1,0 +1,1042 @@
+{
+  "experiment": "r09_independent_capability_exchange_and_contract_matching",
+  "protocol_version": 1,
+  "backend": "deterministic_policy_comparison",
+  "live_model_calls": 0,
+  "task_profiles": [
+    {
+      "name": "status_by_region",
+      "local_capability": "filter_status",
+      "required_capability": "group_sum_region",
+      "irrelevant_offer": "group_sum_category",
+      "heldout_cases": 12
+    },
+    {
+      "name": "status_by_category",
+      "local_capability": "filter_status",
+      "required_capability": "group_sum_category",
+      "irrelevant_offer": "group_sum_region",
+      "heldout_cases": 12
+    },
+    {
+      "name": "category_by_region",
+      "local_capability": "filter_category",
+      "required_capability": "group_sum_region",
+      "irrelevant_offer": "group_sum_category",
+      "heldout_cases": 12
+    },
+    {
+      "name": "category_by_category",
+      "local_capability": "filter_category",
+      "required_capability": "group_sum_category",
+      "irrelevant_offer": "group_sum_region",
+      "heldout_cases": 12
+    }
+  ],
+  "offer_catalog_bytes": 649,
+  "donor_packages": {
+    "group_sum_region": {
+      "source_archive_id": "r09-donor-region",
+      "source_branch": "specialist",
+      "source_revision": "f67d8188fe47eea0f57a803615cc4a37bff4d76183d173ab3b76d3967d6e89f4",
+      "artifact_id": "8a1e4e3c6ce851b11701e0da6037f199f7ebe2b41971f377f3dc1090c6a4c7d9",
+      "package_digest": "fdad622c20787f10493263ea137ab0aff28e65c83a3293d3ea5f0aeb496019b1",
+      "payload_bytes": 3417,
+      "lineage_references": 2
+    },
+    "group_sum_category": {
+      "source_archive_id": "r09-donor-category",
+      "source_branch": "specialist",
+      "source_revision": "f0a5019477e9168cf0b07a7e68adaf422d9267abafa36297b824019f1eac37e4",
+      "artifact_id": "3996db623f610f950c034433f69b5881c950cd8a800346dd09a9176d9c03a5fc",
+      "package_digest": "d849cbe1f0f14ad1c84cf29ad9a1a8c668576a54317be9e410dd520a1cee72dd",
+      "payload_bytes": 3460,
+      "lineage_references": 2
+    }
+  },
+  "conditions": {
+    "isolation": {
+      "participants": 4,
+      "task_cases_passed": 0,
+      "task_cases_total": 48,
+      "task_accuracy": 0.0,
+      "participants_with_full_task_success": 0,
+      "retention_cases_passed": 48,
+      "retention_cases_total": 48,
+      "local_capabilities_retained": true,
+      "packages_imported": 0,
+      "irrelevant_offers_imported": 0,
+      "package_bytes_received": 0,
+      "offer_catalog_bytes_received": 0,
+      "total_communication_bytes_received": 0,
+      "distinct_active_capability_sets": 2,
+      "all_source_revisions_remain_external": true,
+      "selections_matching_fixed_selective": 0,
+      "all_selections_match_fixed_selective": false
+    },
+    "fixed_selective": {
+      "participants": 4,
+      "task_cases_passed": 48,
+      "task_cases_total": 48,
+      "task_accuracy": 1.0,
+      "participants_with_full_task_success": 4,
+      "retention_cases_passed": 48,
+      "retention_cases_total": 48,
+      "local_capabilities_retained": true,
+      "packages_imported": 4,
+      "irrelevant_offers_imported": 0,
+      "package_bytes_received": 13754,
+      "offer_catalog_bytes_received": 2596,
+      "total_communication_bytes_received": 16350,
+      "distinct_active_capability_sets": 4,
+      "all_source_revisions_remain_external": true,
+      "selections_matching_fixed_selective": 4,
+      "all_selections_match_fixed_selective": true
+    },
+    "unrestricted": {
+      "participants": 4,
+      "task_cases_passed": 48,
+      "task_cases_total": 48,
+      "task_accuracy": 1.0,
+      "participants_with_full_task_success": 4,
+      "retention_cases_passed": 48,
+      "retention_cases_total": 48,
+      "local_capabilities_retained": true,
+      "packages_imported": 8,
+      "irrelevant_offers_imported": 4,
+      "package_bytes_received": 27508,
+      "offer_catalog_bytes_received": 2596,
+      "total_communication_bytes_received": 30104,
+      "distinct_active_capability_sets": 2,
+      "all_source_revisions_remain_external": true,
+      "selections_matching_fixed_selective": 0,
+      "all_selections_match_fixed_selective": false
+    },
+    "random_one": {
+      "participants": 4,
+      "task_cases_passed": 24,
+      "task_cases_total": 48,
+      "task_accuracy": 0.5,
+      "participants_with_full_task_success": 2,
+      "retention_cases_passed": 48,
+      "retention_cases_total": 48,
+      "local_capabilities_retained": true,
+      "packages_imported": 4,
+      "irrelevant_offers_imported": 2,
+      "package_bytes_received": 13754,
+      "offer_catalog_bytes_received": 2596,
+      "total_communication_bytes_received": 16350,
+      "distinct_active_capability_sets": 4,
+      "all_source_revisions_remain_external": true,
+      "selections_matching_fixed_selective": 2,
+      "all_selections_match_fixed_selective": false
+    },
+    "contract_matcher": {
+      "participants": 4,
+      "task_cases_passed": 48,
+      "task_cases_total": 48,
+      "task_accuracy": 1.0,
+      "participants_with_full_task_success": 4,
+      "retention_cases_passed": 48,
+      "retention_cases_total": 48,
+      "local_capabilities_retained": true,
+      "packages_imported": 4,
+      "irrelevant_offers_imported": 0,
+      "package_bytes_received": 13754,
+      "offer_catalog_bytes_received": 2596,
+      "total_communication_bytes_received": 16350,
+      "distinct_active_capability_sets": 4,
+      "all_source_revisions_remain_external": true,
+      "selections_matching_fixed_selective": 4,
+      "all_selections_match_fixed_selective": true
+    }
+  },
+  "details": {
+    "isolation": [
+      {
+        "task": "status_by_region",
+        "archive_id": "r09-status_by_region-isolation",
+        "archive_file": "recipient-status_by_region-isolation.sqlite",
+        "local_capability": "filter_status",
+        "local_artifact_id": "f0c8e3a9faabd2f408726463d66162efd5009e279e72d1c5050fc63fb6e4bd2c",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [],
+        "selection_matches_fixed_selective": false,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 0,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_status"
+        ],
+        "composed": false,
+        "composition_artifact_id": null,
+        "task_passed": 0,
+        "task_total": 12,
+        "task_accuracy": 0.0,
+        "task_case_digest": "99b2fe53cadf2bfeb2fec65e137ef8fb3eedee1db8d3f651a5038f76c11592f4",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 0,
+        "recipient_revision_count": 3,
+        "offer_catalog_bytes_received": 0,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "b5790e0d835d41be7bbd7ad8dc3cb06d400ef5647650abb0e68f9d75b19a24fb"
+      },
+      {
+        "task": "status_by_category",
+        "archive_id": "r09-status_by_category-isolation",
+        "archive_file": "recipient-status_by_category-isolation.sqlite",
+        "local_capability": "filter_status",
+        "local_artifact_id": "311efd9e13c00c16a6ed5fe05677668772544031a9d30fe92612e5dd294f2937",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [],
+        "selection_matches_fixed_selective": false,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 0,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_status"
+        ],
+        "composed": false,
+        "composition_artifact_id": null,
+        "task_passed": 0,
+        "task_total": 12,
+        "task_accuracy": 0.0,
+        "task_case_digest": "c28a2d70907db2670f916d993699ef5a55c88a42c3a8739f48b1a72dcce20fa8",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 0,
+        "recipient_revision_count": 3,
+        "offer_catalog_bytes_received": 0,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "fc1bbc9f25d3715eff04dc371c662272f0e51f071c130f6f1232ba220f8cd101"
+      },
+      {
+        "task": "category_by_region",
+        "archive_id": "r09-category_by_region-isolation",
+        "archive_file": "recipient-category_by_region-isolation.sqlite",
+        "local_capability": "filter_category",
+        "local_artifact_id": "d3976807aebe3431eaa40edf8a761fd515725d514634852e47f00677a105cd32",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [],
+        "selection_matches_fixed_selective": false,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 0,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_category"
+        ],
+        "composed": false,
+        "composition_artifact_id": null,
+        "task_passed": 0,
+        "task_total": 12,
+        "task_accuracy": 0.0,
+        "task_case_digest": "33f2f2f0c970ce6276d5ebe861bacd84d1e5238c9eaf16bc7e7834ec9fd3f725",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 0,
+        "recipient_revision_count": 3,
+        "offer_catalog_bytes_received": 0,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "9067916019c5d863366f483f89187975c6208315345133a0b6d21651860797fc"
+      },
+      {
+        "task": "category_by_category",
+        "archive_id": "r09-category_by_category-isolation",
+        "archive_file": "recipient-category_by_category-isolation.sqlite",
+        "local_capability": "filter_category",
+        "local_artifact_id": "0cdb38a35a5342b5c0f832c0f3cf526936f380795b02c30ebf6735762c616a04",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [],
+        "selection_matches_fixed_selective": false,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 0,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_category"
+        ],
+        "composed": false,
+        "composition_artifact_id": null,
+        "task_passed": 0,
+        "task_total": 12,
+        "task_accuracy": 0.0,
+        "task_case_digest": "9aa9213244d0e25c492e1f447a04e0adec900bb4d07eb82fd4bed8bea11e4bfb",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 0,
+        "recipient_revision_count": 3,
+        "offer_catalog_bytes_received": 0,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "588215c6756c3757f026dddf841fed6da31a56238268b77bfc696b720c3531d3"
+      }
+    ],
+    "fixed_selective": [
+      {
+        "task": "status_by_region",
+        "archive_id": "r09-status_by_region-fixed_selective",
+        "archive_file": "recipient-status_by_region-fixed_selective.sqlite",
+        "local_capability": "filter_status",
+        "local_artifact_id": "c0e0f686b76e4a2933278586dca8c4df1dd50eb8360c746fb1d161c950cb757f",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_region"
+        ],
+        "selection_matches_fixed_selective": true,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 3417,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_status",
+          "group_sum_region"
+        ],
+        "composed": true,
+        "composition_artifact_id": "bf2feefe44b12f1ce0ec52009585f8f1e1ea0d36754eafb8feeec5bf1db96b09",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "99b2fe53cadf2bfeb2fec65e137ef8fb3eedee1db8d3f651a5038f76c11592f4",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 5,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "0f69355343dc4e2ab3ae9c382b3c0873e39400a4444014d0df7535faf4b7ad7e"
+      },
+      {
+        "task": "status_by_category",
+        "archive_id": "r09-status_by_category-fixed_selective",
+        "archive_file": "recipient-status_by_category-fixed_selective.sqlite",
+        "local_capability": "filter_status",
+        "local_artifact_id": "0e5086b1a6fb58dee4e9b85349cc1998d6713557ea4b934cd380507df5f04d60",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_category"
+        ],
+        "selection_matches_fixed_selective": true,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 3460,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_status",
+          "group_sum_category"
+        ],
+        "composed": true,
+        "composition_artifact_id": "a5a3c85d0a0aaa087ba6c824e20931663519b9ecb9aa642836a5575c2f2b6f08",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "c28a2d70907db2670f916d993699ef5a55c88a42c3a8739f48b1a72dcce20fa8",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 5,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "220745781c7859b11e4faf17573c9d26472d0b8bf5fad4d2da80e98059769f0e"
+      },
+      {
+        "task": "category_by_region",
+        "archive_id": "r09-category_by_region-fixed_selective",
+        "archive_file": "recipient-category_by_region-fixed_selective.sqlite",
+        "local_capability": "filter_category",
+        "local_artifact_id": "81080dd8dfee52220de974ec8656dc70e6548380a2a48e71d7b63746d20aba93",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_region"
+        ],
+        "selection_matches_fixed_selective": true,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 3417,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_category",
+          "group_sum_region"
+        ],
+        "composed": true,
+        "composition_artifact_id": "aba42c0e679cd74d6b8ac7cb4898d38c4c26db596eb0ca9a384392a806c5ff20",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "33f2f2f0c970ce6276d5ebe861bacd84d1e5238c9eaf16bc7e7834ec9fd3f725",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 5,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "311ef7fb892a6e8fb98846755246dfce6d518874e731d74e1887f80266f10e28"
+      },
+      {
+        "task": "category_by_category",
+        "archive_id": "r09-category_by_category-fixed_selective",
+        "archive_file": "recipient-category_by_category-fixed_selective.sqlite",
+        "local_capability": "filter_category",
+        "local_artifact_id": "afae70c5ec6a2d581d1a994209fb237aad2fc0fd93d42ccebec005a7b08813f1",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_category"
+        ],
+        "selection_matches_fixed_selective": true,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 3460,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_category",
+          "group_sum_category"
+        ],
+        "composed": true,
+        "composition_artifact_id": "51f8bc0063ba26e1fba251174ce94cee67edb8dc79b36b550f4537c659ad5dee",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "9aa9213244d0e25c492e1f447a04e0adec900bb4d07eb82fd4bed8bea11e4bfb",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 5,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "fe8a7db2c3bc1bc109f9122273e56ffce9d806bb44c4b5138b670ea9b6b1379c"
+      }
+    ],
+    "unrestricted": [
+      {
+        "task": "status_by_region",
+        "archive_id": "r09-status_by_region-unrestricted",
+        "archive_file": "recipient-status_by_region-unrestricted.sqlite",
+        "local_capability": "filter_status",
+        "local_artifact_id": "955a0af3669e95051e74fcdd033d49b557a8868dddb6b453c9e5cbc4c2783c19",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_category",
+          "group_sum_region"
+        ],
+        "selection_matches_fixed_selective": false,
+        "irrelevant_offers_imported": [
+          "group_sum_category"
+        ],
+        "package_bytes_received": 6877,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_status",
+          "group_sum_category",
+          "group_sum_region"
+        ],
+        "composed": true,
+        "composition_artifact_id": "2942358ede41214e75fcdebd6dce93ff68a728ebf01237b95fead5ba7dbf1af5",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "99b2fe53cadf2bfeb2fec65e137ef8fb3eedee1db8d3f651a5038f76c11592f4",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 4,
+        "recipient_revision_count": 6,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "89a7bbeada9e214ffb8aefd97d61d7a96f206d6e89e04f3d4e20feb8aa4c568d"
+      },
+      {
+        "task": "status_by_category",
+        "archive_id": "r09-status_by_category-unrestricted",
+        "archive_file": "recipient-status_by_category-unrestricted.sqlite",
+        "local_capability": "filter_status",
+        "local_artifact_id": "aef8c2f00a9a8c2d9dbff87ab51e61a06e98ebd5e8bb886b64dac33db68efc1a",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_category",
+          "group_sum_region"
+        ],
+        "selection_matches_fixed_selective": false,
+        "irrelevant_offers_imported": [
+          "group_sum_region"
+        ],
+        "package_bytes_received": 6877,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_status",
+          "group_sum_category",
+          "group_sum_region"
+        ],
+        "composed": true,
+        "composition_artifact_id": "9acc82ab3c22a26e535078818aa5212387cb7abc52875e00251b58da55c187eb",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "c28a2d70907db2670f916d993699ef5a55c88a42c3a8739f48b1a72dcce20fa8",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 4,
+        "recipient_revision_count": 6,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "4926a91f38eaa5568d49478729960c1ac86462ab73ba4852b79edc4afa7e1348"
+      },
+      {
+        "task": "category_by_region",
+        "archive_id": "r09-category_by_region-unrestricted",
+        "archive_file": "recipient-category_by_region-unrestricted.sqlite",
+        "local_capability": "filter_category",
+        "local_artifact_id": "6f2939be81b323b07fe00b29d4835576dba1541b117fb656ea054a870680e8ac",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_category",
+          "group_sum_region"
+        ],
+        "selection_matches_fixed_selective": false,
+        "irrelevant_offers_imported": [
+          "group_sum_category"
+        ],
+        "package_bytes_received": 6877,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_category",
+          "group_sum_category",
+          "group_sum_region"
+        ],
+        "composed": true,
+        "composition_artifact_id": "3211e87cb1241205205dbe43c45eba77d50e430a60f9d7a2794749a65215762e",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "33f2f2f0c970ce6276d5ebe861bacd84d1e5238c9eaf16bc7e7834ec9fd3f725",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 4,
+        "recipient_revision_count": 6,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "c079bd4c4b1310324f1cea7f077cb41311d994c487188b8ef662329b14c6ecd8"
+      },
+      {
+        "task": "category_by_category",
+        "archive_id": "r09-category_by_category-unrestricted",
+        "archive_file": "recipient-category_by_category-unrestricted.sqlite",
+        "local_capability": "filter_category",
+        "local_artifact_id": "8f1af4a5ed7fd06a7400a1e348f1630022d1dd9a4f2e2ce0c2b4c4199411b19d",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_category",
+          "group_sum_region"
+        ],
+        "selection_matches_fixed_selective": false,
+        "irrelevant_offers_imported": [
+          "group_sum_region"
+        ],
+        "package_bytes_received": 6877,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_category",
+          "group_sum_category",
+          "group_sum_region"
+        ],
+        "composed": true,
+        "composition_artifact_id": "6ec2400405a6bd059905cb6abb62a02f0c4993b3d2b14fc406ce3b351ad820cf",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "9aa9213244d0e25c492e1f447a04e0adec900bb4d07eb82fd4bed8bea11e4bfb",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 4,
+        "recipient_revision_count": 6,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "d55111ff1790d2dd5e3dfcec21fe3a677d404e2b49df0dc3653c5edc8d35f144"
+      }
+    ],
+    "random_one": [
+      {
+        "task": "status_by_region",
+        "archive_id": "r09-status_by_region-random_one",
+        "archive_file": "recipient-status_by_region-random_one.sqlite",
+        "local_capability": "filter_status",
+        "local_artifact_id": "9099e2bdf4b41cea59c59e115412cae99f1ef7e49defba334579856bcf65f070",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_region"
+        ],
+        "selection_matches_fixed_selective": true,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 3417,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_status",
+          "group_sum_region"
+        ],
+        "composed": true,
+        "composition_artifact_id": "80262398de14d3699a774a3ab012b2a7ae2912d52e855986bdaceb194f813740",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "99b2fe53cadf2bfeb2fec65e137ef8fb3eedee1db8d3f651a5038f76c11592f4",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 5,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "9c080cfd16d7c80ec9e77909b54eb5b4fd5859aef7393094ae6d3c63382540ea"
+      },
+      {
+        "task": "status_by_category",
+        "archive_id": "r09-status_by_category-random_one",
+        "archive_file": "recipient-status_by_category-random_one.sqlite",
+        "local_capability": "filter_status",
+        "local_artifact_id": "32514322d7c6e3e5fae7aecdccce076c1f5cba43591c23b113d6e50c36206f86",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_category"
+        ],
+        "selection_matches_fixed_selective": true,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 3460,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_status",
+          "group_sum_category"
+        ],
+        "composed": true,
+        "composition_artifact_id": "187b57fb2652d161bb580a92792dfa2e0f27c754c5a6d0d12b24e8eb0d979652",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "c28a2d70907db2670f916d993699ef5a55c88a42c3a8739f48b1a72dcce20fa8",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 5,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "13715c45109ee9a9aee58bcdb87042d5fbed74f9b873e3893f003a7b07724fca"
+      },
+      {
+        "task": "category_by_region",
+        "archive_id": "r09-category_by_region-random_one",
+        "archive_file": "recipient-category_by_region-random_one.sqlite",
+        "local_capability": "filter_category",
+        "local_artifact_id": "5b3c5141074483bc676939805147dfa2f2a51cb1c0bebbbd7aeac236134df62b",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_category"
+        ],
+        "selection_matches_fixed_selective": false,
+        "irrelevant_offers_imported": [
+          "group_sum_category"
+        ],
+        "package_bytes_received": 3460,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_category",
+          "group_sum_category"
+        ],
+        "composed": false,
+        "composition_artifact_id": null,
+        "task_passed": 0,
+        "task_total": 12,
+        "task_accuracy": 0.0,
+        "task_case_digest": "33f2f2f0c970ce6276d5ebe861bacd84d1e5238c9eaf16bc7e7834ec9fd3f725",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 4,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "555f6e3c9f8271a03d1314cbe19d69a039c814b764b88785c8811a3ac622558c"
+      },
+      {
+        "task": "category_by_category",
+        "archive_id": "r09-category_by_category-random_one",
+        "archive_file": "recipient-category_by_category-random_one.sqlite",
+        "local_capability": "filter_category",
+        "local_artifact_id": "bd9cefc71795045d6957357c575c4879c88bed6d6bf520c0139218c3a32a1d93",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_region"
+        ],
+        "selection_matches_fixed_selective": false,
+        "irrelevant_offers_imported": [
+          "group_sum_region"
+        ],
+        "package_bytes_received": 3417,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_category",
+          "group_sum_region"
+        ],
+        "composed": false,
+        "composition_artifact_id": null,
+        "task_passed": 0,
+        "task_total": 12,
+        "task_accuracy": 0.0,
+        "task_case_digest": "9aa9213244d0e25c492e1f447a04e0adec900bb4d07eb82fd4bed8bea11e4bfb",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 4,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "c4501b8f8d35ff4fafc59e7a2f62ac589d18af558c88818046c9c3ace6cf935e"
+      }
+    ],
+    "contract_matcher": [
+      {
+        "task": "status_by_region",
+        "archive_id": "r09-status_by_region-contract_matcher",
+        "archive_file": "recipient-status_by_region-contract_matcher.sqlite",
+        "local_capability": "filter_status",
+        "local_artifact_id": "8e20e0bedef37d390afb8311c7d6c612d6ce10e5cc0960d1c579767c32443ad7",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_region"
+        ],
+        "selection_matches_fixed_selective": true,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 3417,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_status",
+          "group_sum_region"
+        ],
+        "composed": true,
+        "composition_artifact_id": "43d875af8dd6bda992e4f8f0a897fe1373d5b20cef109f8e0182dd1792ea3b45",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "99b2fe53cadf2bfeb2fec65e137ef8fb3eedee1db8d3f651a5038f76c11592f4",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 5,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "a30d66d2bd5ad8ecf11157ed4890b6b2556d1187297d6ec1129ad241965bf4d9"
+      },
+      {
+        "task": "status_by_category",
+        "archive_id": "r09-status_by_category-contract_matcher",
+        "archive_file": "recipient-status_by_category-contract_matcher.sqlite",
+        "local_capability": "filter_status",
+        "local_artifact_id": "80273334e810698ddf2713b663cbda8a9420756a72a91bb234f38171df1ad47f",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_category"
+        ],
+        "selection_matches_fixed_selective": true,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 3460,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_status",
+          "group_sum_category"
+        ],
+        "composed": true,
+        "composition_artifact_id": "88188ba79b3355c62509e3fbf0274eddfdb00b6280398eab19fd0e8825995d09",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "c28a2d70907db2670f916d993699ef5a55c88a42c3a8739f48b1a72dcce20fa8",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 5,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "34a770cc1e1e161bef6e11f9e7d4f1da843bc054996d8aad3a3264c32931e8b0"
+      },
+      {
+        "task": "category_by_region",
+        "archive_id": "r09-category_by_region-contract_matcher",
+        "archive_file": "recipient-category_by_region-contract_matcher.sqlite",
+        "local_capability": "filter_category",
+        "local_artifact_id": "9dc1bca72db1aad0637e14adf1b74391281055055f1996ce6b01365e11f8c109",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_region"
+        ],
+        "selection_matches_fixed_selective": true,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 3417,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_category",
+          "group_sum_region"
+        ],
+        "composed": true,
+        "composition_artifact_id": "481aa98af5f53b62f1b3582f07c0856ac34832d43c61de00cc51f9c356b74f74",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "33f2f2f0c970ce6276d5ebe861bacd84d1e5238c9eaf16bc7e7834ec9fd3f725",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 5,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "c58eaa82b032f2a9e32af3014b13cb75c86ae89fcbca00eada6305606d23f733"
+      },
+      {
+        "task": "category_by_category",
+        "archive_id": "r09-category_by_category-contract_matcher",
+        "archive_file": "recipient-category_by_category-contract_matcher.sqlite",
+        "local_capability": "filter_category",
+        "local_artifact_id": "51a2579dabc890a447c05147f6534d3a6dacbc3bc086c9b3be2fbb1c4dc4b9da",
+        "local_capability_retained": true,
+        "retention_cases_passed": 12,
+        "retention_cases_total": 12,
+        "selected_offers": [
+          "group_sum_category"
+        ],
+        "selection_matches_fixed_selective": true,
+        "irrelevant_offers_imported": [],
+        "package_bytes_received": 3460,
+        "offer_catalog_bytes": 649,
+        "available_capabilities": [
+          "filter_category",
+          "group_sum_category"
+        ],
+        "composed": true,
+        "composition_artifact_id": "e19f534ae1444fb931fdd649d4b0dfb98a40701d60418e79e57f19e0e9fa4ff4",
+        "task_passed": 12,
+        "task_total": 12,
+        "task_accuracy": 1.0,
+        "task_case_digest": "9aa9213244d0e25c492e1f447a04e0adec900bb4d07eb82fd4bed8bea11e4bfb",
+        "selection_frozen_before_holdout": true,
+        "source_revisions_remain_external": true,
+        "imported_lineage_references": 2,
+        "recipient_revision_count": 5,
+        "offer_catalog_bytes_received": 649,
+        "sqlite_integrity": "ok",
+        "foreign_key_errors": [],
+        "branch_head": "dd1aee78c04029c11c0b3e042b7d67f749c1f4a15540e6f9d529e8b349fddfe1"
+      }
+    ]
+  },
+  "archive_integrity": [
+    {
+      "file": "recipient-status_by_region-isolation.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-status_by_region-fixed_selective.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-status_by_region-unrestricted.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-status_by_region-random_one.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-status_by_region-contract_matcher.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-status_by_category-isolation.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-status_by_category-fixed_selective.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-status_by_category-unrestricted.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-status_by_category-random_one.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-status_by_category-contract_matcher.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-category_by_region-isolation.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-category_by_region-fixed_selective.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-category_by_region-unrestricted.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-category_by_region-random_one.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-category_by_region-contract_matcher.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-category_by_category-isolation.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-category_by_category-fixed_selective.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-category_by_category-unrestricted.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-category_by_category-random_one.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "recipient-category_by_category-contract_matcher.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "donor-region.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    },
+    {
+      "file": "donor-category.sqlite",
+      "sqlite": "ok",
+      "foreign_key_errors": []
+    }
+  ],
+  "donor_archives_unchanged_by_export": {
+    "group_sum_region": true,
+    "group_sum_category": true
+  },
+  "donor_archives_unchanged_during_exchange": {
+    "group_sum_region": true,
+    "group_sum_category": true
+  },
+  "donor_archive_hashes": {
+    "group_sum_region": {
+      "before_export": "9d16622e2720725eb679f09556f7ff34d6f20f94a4fb205fd57e228e5dc663f3",
+      "after_export_open": "9d16622e2720725eb679f09556f7ff34d6f20f94a4fb205fd57e228e5dc663f3",
+      "after_export_closed": "9d16622e2720725eb679f09556f7ff34d6f20f94a4fb205fd57e228e5dc663f3",
+      "after_exchange": "9d16622e2720725eb679f09556f7ff34d6f20f94a4fb205fd57e228e5dc663f3"
+    },
+    "group_sum_category": {
+      "before_export": "f1155f12c9c3e1d946db5949bf251cd426bc3f591b0e3bdb45537db5424cc87f",
+      "after_export_open": "f1155f12c9c3e1d946db5949bf251cd426bc3f591b0e3bdb45537db5424cc87f",
+      "after_export_closed": "f1155f12c9c3e1d946db5949bf251cd426bc3f591b0e3bdb45537db5424cc87f",
+      "after_exchange": "f1155f12c9c3e1d946db5949bf251cd426bc3f591b0e3bdb45537db5424cc87f"
+    }
+  },
+  "archive_sha256": {
+    "recipient-status_by_region-isolation.sqlite": "5db8ed682305309caf6459791a478a9214b77e8b685c2376c700807472f8c6d4",
+    "recipient-status_by_region-fixed_selective.sqlite": "20b384bb7e0685a4a0fd949463e08394bb9231ae9b45a80693385f7a2f348b6c",
+    "recipient-status_by_region-unrestricted.sqlite": "78df169adf8cc882bd3d37fa66cded436d027eb5f8125bc534f59675b699e2de",
+    "recipient-status_by_region-random_one.sqlite": "646b78a0d5ef31b05c76140c59ad9a0c5f57fe6b9068c807825949c291933fba",
+    "recipient-status_by_region-contract_matcher.sqlite": "891b1dd5d7773b1a4b74249eb83ba677769ef2889386cd631f3468c20605a635",
+    "recipient-status_by_category-isolation.sqlite": "2531ab543a6645e2d9872279a4a28b5d5a726cc37a51a5caa4c48b5a89cc5000",
+    "recipient-status_by_category-fixed_selective.sqlite": "9d91e4135ac57476336205d65aca79aa2e6b7ee653bf3de5a1b030a3d342266e",
+    "recipient-status_by_category-unrestricted.sqlite": "9577a074a123b785572f5fecb6a3d9ac042163092ab15982b39c4802931cba37",
+    "recipient-status_by_category-random_one.sqlite": "403ac9da9bfa139cdcf4789bd2205122860ebd57a2a4709ec7aba9dfc32802bf",
+    "recipient-status_by_category-contract_matcher.sqlite": "2b15bbca7a836a19fb6ec4321020f124139985a20fc810a0c917011582c42225",
+    "recipient-category_by_region-isolation.sqlite": "0797dda332f96eaeedbea0d684d51298c21fd892e295c78b97c0f97ea70d12a7",
+    "recipient-category_by_region-fixed_selective.sqlite": "bb8ba9ac345cc7667b759128f85a40a475ee70c640c651032cec33c5c0d6a99b",
+    "recipient-category_by_region-unrestricted.sqlite": "e28265f612db76cfeb29402efd67577cf138656399cd007896feeeae00a226dd",
+    "recipient-category_by_region-random_one.sqlite": "0974b4e98a5a6eabbe8cfc0615136c4862d103b8c8242c892fc0f2ae8f8537b9",
+    "recipient-category_by_region-contract_matcher.sqlite": "661f22d4c01e67b51d813e709e2de0bbaf89bf2c0cada144582a38cbf36e2402",
+    "recipient-category_by_category-isolation.sqlite": "3aebf79cdc527b177fc7516fd52ceb683d78575c58d56794ce827154dc869b8f",
+    "recipient-category_by_category-fixed_selective.sqlite": "ce199efcebd68407c4947622ee952a575d3935bd6b0a098e5cd50dde3e18915b",
+    "recipient-category_by_category-unrestricted.sqlite": "022e732b8bbb0e248435d98693a503e1b0fddd3c0bf1a502ae0e622584f83d81",
+    "recipient-category_by_category-random_one.sqlite": "4ddfec1d653e09501d4f3221a8da6db4b465b5e048a1a56b96c3007084ddfddc",
+    "recipient-category_by_category-contract_matcher.sqlite": "a8f34ba16a95f00fe25831ee129656a90a0eb2e46d2cb4c77dc59fc55279fa16",
+    "donor-region.sqlite": "9d16622e2720725eb679f09556f7ff34d6f20f94a4fb205fd57e228e5dc663f3",
+    "donor-category.sqlite": "f1155f12c9c3e1d946db5949bf251cd426bc3f591b0e3bdb45537db5424cc87f"
+  },
+  "limitations": [
+    "Contract matching is a deterministic exact-step matcher, not a live model or autonomous goal generator.",
+    "The experimenter-defined task contract exposes the required operation sequence to the matcher.",
+    "Contract-matcher selections are compared explicitly with fixed selective transfer.",
+    "Four related task profiles and twelve held-out cases per profile do not establish broad generalization.",
+    "Packages carry a content hash and internally checked lineage references, but no digital signature or authenticated origin.",
+    "Lineage revision bodies are checked in the source archive before export; the recipient preserves the compact revision-id and parent-id chain without importing donor revisions into its own history.",
+    "The experiment uses local SQLite files and in-process package objects, not a network transport or concurrent processes.",
+    "The bounded DSL and its operations remain experimenter-defined."
+  ]
+}

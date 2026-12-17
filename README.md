@@ -28,6 +28,8 @@ The [R07 developmental rule controls](experiments/R07_CONTROLS.md) make a small 
 
 The [R08 functional-capability pilot](experiments/CONTINUUM_FUNCTIONAL_CAPABILITIES.md) adds persistent executable capabilities with provenance, selective branch transfer and composition. Selective and unrestricted exchange both solved the narrow held-out composite task in 12/12 cases. The DSL grammar and all experimental choices were predefined or scripted, and the branches shared one SQLite archive. This verifies a functional substrate for further research, not autonomous capability acquisition or open-ended development.
 
+The [R09 independent capability exchange pilot](experiments/R09_EXCHANGE.md) transfers provenance-bearing artifacts between separate SQLite archives. Fixed selective, unrestricted and contract matching solved 48/48 composite cases, compared with 0/48 in isolation and 24/48 with random choice. All retained their local capabilities. Contract matching uses an experimenter-supplied executable goal and duplicates fixed selective choices; autonomous acquisition is still unverified.
+
 The initial implementation language is Python. The repository's working language is English. Neither choice constrains the eventual internal representations or architecture of experimental agents.
 
 ## Start here
