@@ -8,6 +8,7 @@ Read GENESIS.md and HANDOFF.md before choosing substantive research or implement
 
 - Maintain the research objective and explicit constraints in GENESIS.md. Treat hypotheses and technical choices as revisable, not established truths. Challenge consequential assumptions rather than agree reflexively.
 - Prefer reuse of existing mechanisms that satisfy the requirements. Reproduce known findings only to validate an integration, test a new condition, or establish a relevant baseline.
+- Preserve external research results in the repository with source links, findings, limitations, and implications for the research direction. Distinguish verified source findings from unverified leads and local experimental results.
 - Keep the implementation focused on the current research question. Avoid imposing a final cognitive architecture, mandatory hierarchy, or universal fitness function without supporting evidence.
 - Use English for repository content; Python is the initial implementation language.
 - Separate observations, interpretations and hypotheses. Record exact code revision, environment, protocol, results and limitations for executed experiments. Preserve negative results. Never report mock runs as live model experiments or unexecuted tests as passed.
