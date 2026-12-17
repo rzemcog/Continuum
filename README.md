@@ -30,6 +30,8 @@ The [R08 functional-capability pilot](experiments/CONTINUUM_FUNCTIONAL_CAPABILIT
 
 The [R09 independent capability exchange pilot](experiments/R09_EXCHANGE.md) transfers provenance-bearing artifacts between separate SQLite archives. Fixed selective, unrestricted and contract matching solved 48/48 composite cases, compared with 0/48 in isolation and 24/48 with random choice. All retained their local capabilities. Contract matching uses an experimenter-supplied executable goal and duplicates fixed selective choices; autonomous acquisition is still unverified.
 
+The [2026-12-18 external research cycle](research/2026-12-18-memory-organization.md) reviews related scientific work and reanalyzes 60 reported task cells from DecentMem v1. The local dual-pool method wins 43, ties one and loses 16 against the best centralized per-cell comparator. The current question shifts toward the relationship between individual experience and learned collective coordination. The analysis is secondary evidence, not a new model experiment or a causal demonstration.
+
 The initial implementation language is Python. The repository's working language is English. Neither choice constrains the eventual internal representations or architecture of experimental agents.
 
 ## Start here

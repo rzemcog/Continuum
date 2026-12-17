@@ -1,0 +1,296 @@
+{
+  "source": "https://arxiv.org/html/2605.22721v1#S6",
+  "unit": "reported percentage-point score difference; AIME24/25 combined",
+  "block_average_vs_best_central_average": {
+    "n": 15,
+    "wins": 14,
+    "ties": 0,
+    "losses": 1,
+    "mean_delta_pp": 4.6502,
+    "min_delta_pp": -0.27,
+    "max_delta_pp": 13.2675
+  },
+  "task_cell_vs_best_central": {
+    "n": 60,
+    "wins": 43,
+    "ties": 1,
+    "losses": 16,
+    "mean_delta_pp": 3.1315,
+    "min_delta_pp": -4.58,
+    "max_delta_pp": 15.78
+  },
+  "task_cell_vs_g_memory": {
+    "n": 60,
+    "wins": 47,
+    "ties": 0,
+    "losses": 13,
+    "mean_delta_pp": 4.8928,
+    "min_delta_pp": -3.56,
+    "max_delta_pp": 20.0
+  },
+  "task_cell_vs_no_memory": {
+    "n": 60,
+    "wins": 60,
+    "ties": 0,
+    "losses": 0,
+    "mean_delta_pp": 12.5367,
+    "min_delta_pp": 1.67,
+    "max_delta_pp": 41.69
+  },
+  "by_framework": {
+    "AgentNet": {
+      "n": 20,
+      "wins": 17,
+      "ties": 0,
+      "losses": 3,
+      "mean_delta_pp": 5.8735,
+      "min_delta_pp": -1.67,
+      "max_delta_pp": 15.78
+    },
+    "AutoGen": {
+      "n": 20,
+      "wins": 12,
+      "ties": 0,
+      "losses": 8,
+      "mean_delta_pp": 0.6795,
+      "min_delta_pp": -4.58,
+      "max_delta_pp": 4.37
+    },
+    "DyLAN": {
+      "n": 20,
+      "wins": 14,
+      "ties": 1,
+      "losses": 5,
+      "mean_delta_pp": 2.8415,
+      "min_delta_pp": -3.36,
+      "max_delta_pp": 8.33
+    }
+  },
+  "by_task": {
+    "AIME": {
+      "n": 15,
+      "wins": 12,
+      "ties": 1,
+      "losses": 2,
+      "mean_delta_pp": 3.222,
+      "min_delta_pp": -1.67,
+      "max_delta_pp": 8.33
+    },
+    "MBPP": {
+      "n": 15,
+      "wins": 8,
+      "ties": 0,
+      "losses": 7,
+      "mean_delta_pp": 0.7827,
+      "min_delta_pp": -3.65,
+      "max_delta_pp": 6.99
+    },
+    "ALFWorld": {
+      "n": 15,
+      "wins": 9,
+      "ties": 0,
+      "losses": 6,
+      "mean_delta_pp": 3.008,
+      "min_delta_pp": -3.56,
+      "max_delta_pp": 12.31
+    },
+    "BBH": {
+      "n": 15,
+      "wins": 14,
+      "ties": 0,
+      "losses": 1,
+      "mean_delta_pp": 5.5133,
+      "min_delta_pp": -4.58,
+      "max_delta_pp": 15.78
+    }
+  },
+  "non_wins": [
+    {
+      "backbone": "Qwen3-4B",
+      "framework": "AutoGen",
+      "task": "ALFWorld",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -1.44,
+      "delta_g_memory": -1.44,
+      "delta_no_memory": 13.46
+    },
+    {
+      "backbone": "Qwen3-8B",
+      "framework": "DyLAN",
+      "task": "MBPP",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -1.5,
+      "delta_g_memory": -1.5,
+      "delta_no_memory": 7.08
+    },
+    {
+      "backbone": "Qwen3-8B",
+      "framework": "AutoGen",
+      "task": "ALFWorld",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -0.57,
+      "delta_g_memory": -0.57,
+      "delta_no_memory": 12.73
+    },
+    {
+      "backbone": "Qwen3-14B",
+      "framework": "DyLAN",
+      "task": "MBPP",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -3.36,
+      "delta_g_memory": -3.36,
+      "delta_no_memory": 10.29
+    },
+    {
+      "backbone": "Qwen3-14B",
+      "framework": "AutoGen",
+      "task": "MBPP",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -0.49,
+      "delta_g_memory": -0.49,
+      "delta_no_memory": 10.53
+    },
+    {
+      "backbone": "Qwen3-14B",
+      "framework": "AutoGen",
+      "task": "ALFWorld",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -3.56,
+      "delta_g_memory": -3.56,
+      "delta_no_memory": 11.62
+    },
+    {
+      "backbone": "Gemma4-E2B",
+      "framework": "AgentNet",
+      "task": "AIME",
+      "best_central": [
+        "ChatDev"
+      ],
+      "delta_best_central": -1.67,
+      "delta_g_memory": 5.0,
+      "delta_no_memory": 1.67
+    },
+    {
+      "backbone": "Gemma4-E2B",
+      "framework": "DyLAN",
+      "task": "AIME",
+      "best_central": [
+        "ChatDev"
+      ],
+      "delta_best_central": 0.0,
+      "delta_g_memory": 3.33,
+      "delta_no_memory": 5.0
+    },
+    {
+      "backbone": "Gemma4-E2B",
+      "framework": "DyLAN",
+      "task": "MBPP",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -3.1,
+      "delta_g_memory": -3.1,
+      "delta_no_memory": 9.17
+    },
+    {
+      "backbone": "Gemma4-E2B",
+      "framework": "AutoGen",
+      "task": "ALFWorld",
+      "best_central": [
+        "ChatDev"
+      ],
+      "delta_best_central": -1.16,
+      "delta_g_memory": 6.7,
+      "delta_no_memory": 7.05
+    },
+    {
+      "backbone": "Gemma4-E2B",
+      "framework": "AutoGen",
+      "task": "BBH",
+      "best_central": [
+        "ChatDev"
+      ],
+      "delta_best_central": -4.58,
+      "delta_g_memory": -0.3,
+      "delta_no_memory": 6.72
+    },
+    {
+      "backbone": "Gemma4-E4B",
+      "framework": "AgentNet",
+      "task": "MBPP",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -1.22,
+      "delta_g_memory": -1.22,
+      "delta_no_memory": 6.94
+    },
+    {
+      "backbone": "Gemma4-E4B",
+      "framework": "AgentNet",
+      "task": "ALFWorld",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -0.93,
+      "delta_g_memory": -0.93,
+      "delta_no_memory": 5.79
+    },
+    {
+      "backbone": "Gemma4-E4B",
+      "framework": "DyLAN",
+      "task": "MBPP",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -0.96,
+      "delta_g_memory": -0.96,
+      "delta_no_memory": 9.0
+    },
+    {
+      "backbone": "Gemma4-E4B",
+      "framework": "DyLAN",
+      "task": "ALFWorld",
+      "best_central": [
+        "G-Memory"
+      ],
+      "delta_best_central": -0.28,
+      "delta_g_memory": -0.28,
+      "delta_no_memory": 7.93
+    },
+    {
+      "backbone": "Gemma4-E4B",
+      "framework": "AutoGen",
+      "task": "AIME",
+      "best_central": [
+        "ChatDev"
+      ],
+      "delta_best_central": -1.67,
+      "delta_g_memory": 1.67,
+      "delta_no_memory": 5.0
+    },
+    {
+      "backbone": "Gemma4-E4B",
+      "framework": "AutoGen",
+      "task": "MBPP",
+      "best_central": [
+        "ChatDev"
+      ],
+      "delta_best_central": -3.65,
+      "delta_g_memory": -1.78,
+      "delta_no_memory": 3.87
+    }
+  ]
+}

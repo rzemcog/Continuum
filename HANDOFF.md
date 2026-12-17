@@ -1,6 +1,6 @@
 # Research handoff
 
-Updated: 2026-12-17. This is a continuation record, not a binding architecture specification.
+Updated: 2026-12-18. This is a continuation record, not a binding architecture specification.
 
 ## Origin and intent
 
@@ -26,18 +26,30 @@ Working language: English. Initial implementation: Python. Both implementation c
 - No persistent autonomous population, general-purpose cognitive graph, live neural-architecture modification or collective intelligence has been demonstrated.
 - The workbench starts from a root on each invocation; its archive persists revisions but it is not yet a resumable agent lifecycle. Its classifier only predicts labels; it does not execute tools. Its small action catalogue and acceptance criterion are experiment-specific.
 
-## Next milestone: participant-originated capability acquisition and composition
+## Current research direction and intent checkpoint
+
+Cycle 2026-12-18: completed targeted external research and a descriptive secondary analysis. See [individual experience and collective organization](research/2026-12-18-memory-organization.md) for sources, data, method, results and limits.
+
+Intent: investigate when individual developmental histories become functionally important to collective organization. Original charter remains open and unchanged. The earlier trajectory drifted toward engineering an exchange substrate; the human collaborator's questions triggered a literature-first correction. The specific question, analysis and next direction were selected by the assistant. The current bounded goal was to review prior art, reassess previous experiments, choose an open question and obtain a first documented answer. That cycle is complete; the wider research programme is not.
+
+Result: in DecentMem v1 Tables 1-2, agent-local memory with adaptive dual pools wins 43/60 reported task cells, ties 1 and loses 16 against the strongest per-cell centralized comparator. Mean margins vary by framework (+5.8735 pp AgentNet, +2.8415 DyLAN, +0.6795 AutoGen). These results describe bundled methods; they do not isolate locality or demonstrate causal individual differentiation. AgentNet and other published work already address important parts of the founding question. No new model experiment was run.
+
+Next research question: does a learned collective coordination state derive additional value from being matched to members' individual experience, independent of the total acquired capability content? First check prior art for history-swap, membership-change and relabeling controls and inspect reusable implementations. Choose a method that isolates the effect; the candidate design is documented in the report. Do not implement an acquisition extension merely because it was the prior milestone.
+
+Before each substantive iteration, record the active question, rationale and anticipated discriminating evidence here. After the iteration, compare the result against the intended question. Record any material change of direction, its reason and source (new evidence, assistant decision, human observation or technical constraint); distinguish justified revisions from drift. On resumption, recover this checkpoint before choosing work. Keep the original question and evidence preserved through Git history, and preserve the operator's authority and resource limits.
+
+## Deferred milestone: participant-originated capability acquisition and composition
 
 R09 establishes independent archives and a deterministic contract-matching control. It does not show that a participant can formulate its own plan: the experimenter supplies the executable goal and scripts the composition.
 
-The next research question is whether a participant can infer which capability it lacks from a task description or examples, select among offers with opaque or varied labels, and compose the acquired capability with existing experience without being given an executable goal program.
+The deferred research question is whether a participant can infer which capability it lacks from a task description or examples, select among offers with opaque or varied labels, and compose the acquired capability with existing experience without being given an executable goal program.
 
 1. Define task families with varied labels, seeds, ambiguous and decoy offers. Separate task examples from fresh sealed holdout cases. Give all selective policies the same observation and acquisition budgets.
 2. Record participant-originated missing-capability hypotheses, offer selections and composition plans. Freeze the plan before exposing holdout cases; validate and execute it through the bounded substrate without silently correcting it.
 3. Compare fixed metadata heuristics, random choice, unrestricted exchange and isolation. Report acquisition, task success, retention, payload volume, failed plans, irrelevant imports and diversity separately.
 4. Verify the decision interface and leakage controls deterministically before live model use. Run live trials only when the protocol distinguishes participant decisions from hard-coded heuristics and preserves independent holdouts.
 
-R07 iterative mechanism revision and R02/R04 exact-source reproduction remain open research threads. They are not prerequisites for this next experiment. Keep GENESIS unchanged unless evidence or a deliberate research decision warrants a charter revision.
+R07 iterative mechanism revision and R02/R04 exact-source reproduction remain open research threads. They are independent threads, not prerequisites for the current direction. Keep GENESIS unchanged unless evidence or a deliberate research decision warrants a charter revision.
 
 ## Local setup (Windows PowerShell)
 
